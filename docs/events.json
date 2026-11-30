@@ -1,32 +1,5 @@
 [
   {
-    "name": "Recreation Center: Thanksgiving Break Hours",
-    "type": "Recreation Calendar",
-    "public": false,
-    "description": "Rec Center Hours\n11/25: 7am-7pm\n11/26: Closed\n11/27-11/29: 1pm-3pm\n\nPool Hours\n11/26: Closed\n11/27-11/29: 11am-5pm",
-    "extendedDescription": "",
-    "facility": false,
-    "date": "2026-11-29",
-    "startTime": "11:00 AM",
-    "endTime": "5:00 PM",
-    "startMin": 660,
-    "endMin": 1020,
-    "allDay": false,
-    "room": null,
-    "building": null,
-    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/111125_RECCENTER-WP-15.JPG",
-    "contact": {
-      "name": "Emma Lee",
-      "email": "emlee@soka.edu"
-    },
-    "org": "Recreation",
-    "occurrenceCount": 1,
-    "occurrenceDates": [
-      "2026-11-29"
-    ],
-    "lastDate": "2026-11-29"
-  },
-  {
     "name": "Fitness Classes: Strength and Conditioning",
     "type": "Recreation Calendar",
     "public": false,
@@ -288,8 +261,8 @@
     "name": "Faculty Happy Hour",
     "type": "Academic Events and Reservations (Undergraduate)",
     "public": true,
-    "description": "TBA",
-    "extendedDescription": "",
+    "description": "Please join us for our Faculty Happy Hour on Thursday, December 3rd from 4:00 to 6:00 PM in the Curie Faculty Lounge.",
+    "extendedDescription": "<p><a class=\"open_in_new_tab\" href=\"https://soka.box.com/s/v0ggsq54dseoe29d4qw6s1ryouurngtd\">Flyer</a></p>",
     "facility": false,
     "date": "2026-12-03",
     "startTime": "4:00 PM",
@@ -297,9 +270,9 @@
     "startMin": 960,
     "endMin": 1080,
     "allDay": false,
-    "room": null,
-    "building": null,
-    "imageURL": "",
+    "room": "Curie 3rd-Floor Lounge",
+    "building": "",
+    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/Screenshot%202026-11-30%20at%202.54.05%E2%80%AFPM.png",
     "contact": {
       "name": "Janna Skye",
       "email": "jskye@soka.edu"
@@ -451,6 +424,33 @@
     "lastDate": "2026-12-04"
   },
   {
+    "name": "University Talk by Dr. Mika Suzuki",
+    "type": "Campus Events",
+    "public": true,
+    "description": "",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2026-12-04",
+    "startTime": "5:00 PM",
+    "endTime": "6:00 PM",
+    "startMin": 1020,
+    "endMin": 1080,
+    "allDay": false,
+    "room": "Founders Hall Founder's Meeting Room",
+    "building": "Founders Hall",
+    "imageURL": "",
+    "contact": {
+      "name": "Naoko  Kogure",
+      "email": "nkogure@soka.edu"
+    },
+    "org": "President's Office",
+    "occurrenceCount": 1,
+    "occurrenceDates": [
+      "2026-12-04"
+    ],
+    "lastDate": "2026-12-04"
+  },
+  {
     "name": "VLPO & Instant Radio Showcase",
     "type": "Student Organization Event",
     "public": false,
@@ -586,21 +586,21 @@
     "lastDate": "2026-12-07"
   },
   {
-    "name": "Student Computer Music Recital",
+    "name": "Boundary Unbounded: A Recital of New Computer Music by Student Composers",
     "type": "Academic Events and Reservations (Undergraduate)",
     "public": true,
-    "description": "This program features original works created by students enrolled in CARTS 110: Music Composition with the Computer.",
-    "extendedDescription": "",
+    "description": "The Creative Arts Program is pleased to present Boundary Unbounded. Join us for an inspiring evening showcasing innovative works by student composers who are pushing the boundaries of sound and technology. \n\nStudents in Prof. Golden's course (Creative Arts 110),  coming from around the world and a wide range of prior experience in music, have created original works in diverse genres and styles for your enjoyment and inspiration, using computers in the Digital Arts Lab and Music Studio. Featuring works by: Marie Bocanegra, Francis Chen,  Zeke Duane Rullen, Sofiia Skvaruk, and Jonathan Zay.\n\nCome have a listen!\n\nOpen to the SUA Community",
+    "extendedDescription": "<p>Event  <a class=\"open_in_new_tab\" href=\"https://soka.box.com/s/ywk8ixolu2tyzhgbtvad9gwq35bvmcdp\">Flyer</a></p>",
     "facility": false,
     "date": "2026-12-07",
     "startTime": "7:00 PM",
-    "endTime": "8:30 PM",
+    "endTime": "8:00 PM",
     "startMin": 1140,
-    "endMin": 1230,
+    "endMin": 1200,
     "allDay": false,
     "room": "Black Box Theatre",
     "building": "Performing Arts Center",
-    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/Computer%20Music%20Recital.png",
+    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/Boundary%20Unbounded%202026.jpg",
     "contact": {
       "name": "Michael Golden",
       "email": "golden@soka.edu"
@@ -1725,6 +1725,30 @@
       "2027-01-31"
     ],
     "lastDate": "2027-01-31"
+  },
+  {
+    "name": "Kansai High School",
+    "type": "Academic Events and Reservations (Undergraduate)",
+    "public": true,
+    "description": "The Learning Cluster Coordinator welcomes our friends from Soka Kansai High School to SUA.",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2027-02-02",
+    "startTime": "11:55 AM",
+    "endTime": "4:30 PM",
+    "startMin": 715,
+    "endMin": 990,
+    "allDay": false,
+    "room": "CUR 200",
+    "building": "",
+    "imageURL": "",
+    "contact": null,
+    "org": "Academic Affairs",
+    "occurrenceCount": 1,
+    "occurrenceDates": [
+      "2027-02-02"
+    ],
+    "lastDate": "2027-02-02"
   },
   {
     "name": "Winter Block ends",
