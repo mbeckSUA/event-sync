@@ -432,6 +432,33 @@
     "lastDate": "2026-12-04"
   },
   {
+    "name": "University Talk by Soka University President Suzuki",
+    "type": "Internal Meeting",
+    "public": false,
+    "description": "",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2026-12-04",
+    "startTime": "3:30 PM",
+    "endTime": "4:30 PM",
+    "startMin": 930,
+    "endMin": 990,
+    "allDay": false,
+    "room": "CUR 200",
+    "building": "",
+    "imageURL": "",
+    "contact": {
+      "name": "Hiro Sakai",
+      "email": "sakai@soka.edu"
+    },
+    "org": "President's Office",
+    "occurrenceCount": 1,
+    "occurrenceDates": [
+      "2026-12-04"
+    ],
+    "lastDate": "2026-12-04"
+  },
+  {
     "name": "Investment Office Meeting",
     "type": "Internal Meeting",
     "public": false,
@@ -568,6 +595,33 @@
       "2027-02-02"
     ],
     "lastDate": "2027-02-02"
+  },
+  {
+    "name": "Kansai Soka High School Workshop",
+    "type": "Internal Meeting",
+    "public": false,
+    "description": "",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2027-02-03",
+    "startTime": "9:00 AM",
+    "endTime": "11:00 AM",
+    "startMin": 540,
+    "endMin": 660,
+    "allDay": false,
+    "room": "MAA 207",
+    "building": "",
+    "imageURL": "",
+    "contact": {
+      "name": "Kaitlyn Bourdelais",
+      "email": "kbourdelais@soka.edu"
+    },
+    "org": "Diversity, Equity, and Inclusion",
+    "occurrenceCount": 1,
+    "occurrenceDates": [
+      "2027-02-03"
+    ],
+    "lastDate": "2027-02-03"
   },
   {
     "name": "EDU 520 Seminars",

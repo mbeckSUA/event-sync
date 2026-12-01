@@ -424,33 +424,6 @@
     "lastDate": "2026-12-04"
   },
   {
-    "name": "University Talk by Dr. Mika Suzuki",
-    "type": "Campus Events",
-    "public": true,
-    "description": "",
-    "extendedDescription": "",
-    "facility": false,
-    "date": "2026-12-04",
-    "startTime": "5:00 PM",
-    "endTime": "6:00 PM",
-    "startMin": 1020,
-    "endMin": 1080,
-    "allDay": false,
-    "room": "Founders Hall Founder's Meeting Room",
-    "building": "Founders Hall",
-    "imageURL": "",
-    "contact": {
-      "name": "Naoko  Kogure",
-      "email": "nkogure@soka.edu"
-    },
-    "org": "President's Office",
-    "occurrenceCount": 1,
-    "occurrenceDates": [
-      "2026-12-04"
-    ],
-    "lastDate": "2026-12-04"
-  },
-  {
     "name": "VLPO & Instant Radio Showcase",
     "type": "Student Organization Event",
     "public": false,
@@ -476,33 +449,6 @@
       "2026-12-04"
     ],
     "lastDate": "2026-12-04"
-  },
-  {
-    "name": "Human Rights Day",
-    "type": "Student Organization Event",
-    "public": true,
-    "description": "Join UNA Soka in recognizing Human Rights Day through an engaging discussion on human rights, dignity, and equality. Hear from invited speakers, explore current human rights issues, and discuss how students and communities can contribute to promoting and protecting human rights. Come listen, share your perspective, and join the conversation!",
-    "extendedDescription": "",
-    "facility": false,
-    "date": "2026-12-05",
-    "startTime": "2:00 PM",
-    "endTime": "5:00 PM",
-    "startMin": 840,
-    "endMin": 1020,
-    "allDay": false,
-    "room": "Athenaeum Indoor Main Room",
-    "building": "Athenaeum",
-    "imageURL": "",
-    "contact": {
-      "name": "Melody  Murakami",
-      "email": "mmurakami@soka.edu"
-    },
-    "org": "Student Organizations",
-    "occurrenceCount": 1,
-    "occurrenceDates": [
-      "2026-12-05"
-    ],
-    "lastDate": "2026-12-05"
   },
   {
     "name": "EMBRAZANDO 4.0",
