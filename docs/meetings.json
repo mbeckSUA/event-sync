@@ -6,7 +6,7 @@
     "description": "",
     "extendedDescription": "",
     "facility": false,
-    "date": "2026-11-30",
+    "date": "2026-12-02",
     "startTime": "9:00 AM",
     "endTime": "5:00 PM",
     "startMin": 540,
@@ -20,223 +20,11 @@
       "email": "sspornick@soka.edu"
     },
     "org": "Admissions",
-    "occurrenceCount": 3,
+    "occurrenceCount": 1,
     "occurrenceDates": [
-      "2026-11-30",
-      "2026-12-01",
       "2026-12-02"
     ],
     "lastDate": "2026-12-02"
-  },
-  {
-    "name": "Investment Office Meeting",
-    "type": "Internal Meeting",
-    "public": false,
-    "description": "",
-    "extendedDescription": "",
-    "facility": false,
-    "date": "2026-11-30",
-    "startTime": "11:00 AM",
-    "endTime": "12:00 PM",
-    "startMin": 660,
-    "endMin": 720,
-    "allDay": false,
-    "room": "Founders 114",
-    "building": "",
-    "imageURL": "",
-    "contact": {
-      "name": "Eddie  Ng",
-      "email": "e.ng@soka.edu"
-    },
-    "org": null,
-    "occurrenceCount": 2,
-    "occurrenceDates": [
-      "2026-11-30",
-      "2026-12-14"
-    ],
-    "lastDate": "2026-12-14"
-  },
-  {
-    "name": "Student Affairs Social Media Co Meeting",
-    "type": "Internal Meeting",
-    "public": false,
-    "description": "",
-    "extendedDescription": "",
-    "facility": false,
-    "date": "2026-11-30",
-    "startTime": "2:00 PM",
-    "endTime": "3:00 PM",
-    "startMin": 840,
-    "endMin": 900,
-    "allDay": false,
-    "room": "Student Affairs Large Conference Room (Ikeda 314)",
-    "building": "Ikeda Library",
-    "imageURL": "",
-    "contact": {
-      "name": "Melody  Murakami",
-      "email": "mmurakami@soka.edu"
-    },
-    "org": null,
-    "occurrenceCount": 3,
-    "occurrenceDates": [
-      "2026-11-30",
-      "2026-12-07",
-      "2026-12-14"
-    ],
-    "lastDate": "2026-12-14"
-  },
-  {
-    "name": "Spanish Tutoring sessions",
-    "type": "Student Request Form",
-    "public": false,
-    "description": "",
-    "extendedDescription": "",
-    "facility": false,
-    "date": "2026-11-30",
-    "startTime": "6:00 PM",
-    "endTime": "9:00 PM",
-    "startMin": 1080,
-    "endMin": 1260,
-    "allDay": false,
-    "room": "Study Room 300 B",
-    "building": "Ikeda Library",
-    "imageURL": "",
-    "contact": null,
-    "org": null,
-    "occurrenceCount": 4,
-    "occurrenceDates": [
-      "2026-11-30",
-      "2026-12-01",
-      "2026-12-02",
-      "2026-12-03"
-    ],
-    "lastDate": "2026-12-03"
-  },
-  {
-    "name": "French Tutoring",
-    "type": "Student Request Form",
-    "public": false,
-    "description": "",
-    "extendedDescription": "",
-    "facility": false,
-    "date": "2026-11-30",
-    "startTime": "6:30 PM",
-    "endTime": "9:30 PM",
-    "startMin": 1110,
-    "endMin": 1290,
-    "allDay": false,
-    "room": "Study Room 300 D",
-    "building": "Ikeda Library",
-    "imageURL": "",
-    "contact": null,
-    "org": null,
-    "occurrenceCount": 11,
-    "occurrenceDates": [
-      "2026-11-30",
-      "2026-12-01",
-      "2026-12-02",
-      "2026-12-03",
-      "2026-12-04",
-      "2026-12-05",
-      "2026-12-06",
-      "2026-12-07",
-      "2026-12-08",
-      "2026-12-09",
-      "2026-12-10"
-    ],
-    "lastDate": "2026-12-10"
-  },
-  {
-    "name": "Japanese Tutoring Session",
-    "type": "Student Request Form",
-    "public": false,
-    "description": "We would like to use Study Room J as a Japanese tutoring session. Students who take Japanese can come to the room and practice Japanese.",
-    "extendedDescription": "",
-    "facility": false,
-    "date": "2026-11-30",
-    "startTime": "7:00 PM",
-    "endTime": "10:00 PM",
-    "startMin": 1140,
-    "endMin": 1320,
-    "allDay": false,
-    "room": "Study Room 300 J",
-    "building": "Ikeda Library",
-    "imageURL": "",
-    "contact": null,
-    "org": null,
-    "occurrenceCount": 9,
-    "occurrenceDates": [
-      "2026-11-30",
-      "2026-12-01",
-      "2026-12-02",
-      "2026-12-03",
-      "2026-12-06",
-      "2026-12-07",
-      "2026-12-08",
-      "2026-12-09",
-      "2026-12-10"
-    ],
-    "lastDate": "2026-12-10"
-  },
-  {
-    "name": "Chinese Tutoring, Fall 2026",
-    "type": "Student Request Form",
-    "public": false,
-    "description": "Fall 2026 Chinese tutoring.",
-    "extendedDescription": "",
-    "facility": false,
-    "date": "2026-11-30",
-    "startTime": "7:00 PM",
-    "endTime": "10:00 PM",
-    "startMin": 1140,
-    "endMin": 1320,
-    "allDay": false,
-    "room": "Study Room 301 G",
-    "building": "Ikeda Library",
-    "imageURL": "",
-    "contact": {
-      "name": "Sherry Souktia",
-      "email": "ssouktia.emp@soka.edu"
-    },
-    "org": null,
-    "occurrenceCount": 4,
-    "occurrenceDates": [
-      "2026-11-30",
-      "2026-12-01",
-      "2026-12-02",
-      "2026-12-03"
-    ],
-    "lastDate": "2026-12-03"
-  },
-  {
-    "name": "SMC Weekly Check-in",
-    "type": "Internal Meeting",
-    "public": false,
-    "description": "",
-    "extendedDescription": "",
-    "facility": false,
-    "date": "2026-12-01",
-    "startTime": "10:45 AM",
-    "endTime": "11:45 AM",
-    "startMin": 645,
-    "endMin": 705,
-    "allDay": false,
-    "room": "CUR 218",
-    "building": "Curie Hall",
-    "imageURL": "",
-    "contact": {
-      "name": "Susan Lee",
-      "email": "sulee@soka.edu"
-    },
-    "org": "Marketing / Community Relations",
-    "occurrenceCount": 4,
-    "occurrenceDates": [
-      "2026-12-01",
-      "2026-12-08",
-      "2026-12-15",
-      "2026-12-22"
-    ],
-    "lastDate": "2026-12-22"
   },
   {
     "name": "International Financial Aid Application Workshop",
@@ -294,6 +82,121 @@
     "lastDate": "2026-12-02"
   },
   {
+    "name": "Spanish Tutoring sessions",
+    "type": "Student Request Form",
+    "public": false,
+    "description": "",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2026-12-02",
+    "startTime": "6:00 PM",
+    "endTime": "9:00 PM",
+    "startMin": 1080,
+    "endMin": 1260,
+    "allDay": false,
+    "room": "Study Room 300 B",
+    "building": "Ikeda Library",
+    "imageURL": "",
+    "contact": null,
+    "org": null,
+    "occurrenceCount": 2,
+    "occurrenceDates": [
+      "2026-12-02",
+      "2026-12-03"
+    ],
+    "lastDate": "2026-12-03"
+  },
+  {
+    "name": "French Tutoring",
+    "type": "Student Request Form",
+    "public": false,
+    "description": "",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2026-12-02",
+    "startTime": "6:30 PM",
+    "endTime": "9:30 PM",
+    "startMin": 1110,
+    "endMin": 1290,
+    "allDay": false,
+    "room": "Study Room 300 D",
+    "building": "Ikeda Library",
+    "imageURL": "",
+    "contact": null,
+    "org": null,
+    "occurrenceCount": 9,
+    "occurrenceDates": [
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10"
+    ],
+    "lastDate": "2026-12-10"
+  },
+  {
+    "name": "Japanese Tutoring Session",
+    "type": "Student Request Form",
+    "public": false,
+    "description": "We would like to use Study Room J as a Japanese tutoring session. Students who take Japanese can come to the room and practice Japanese.",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2026-12-02",
+    "startTime": "7:00 PM",
+    "endTime": "10:00 PM",
+    "startMin": 1140,
+    "endMin": 1320,
+    "allDay": false,
+    "room": "Study Room 300 J",
+    "building": "Ikeda Library",
+    "imageURL": "",
+    "contact": null,
+    "org": null,
+    "occurrenceCount": 7,
+    "occurrenceDates": [
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-06",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10"
+    ],
+    "lastDate": "2026-12-10"
+  },
+  {
+    "name": "Chinese Tutoring, Fall 2026",
+    "type": "Student Request Form",
+    "public": false,
+    "description": "Fall 2026 Chinese tutoring.",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2026-12-02",
+    "startTime": "7:00 PM",
+    "endTime": "10:00 PM",
+    "startMin": 1140,
+    "endMin": 1320,
+    "allDay": false,
+    "room": "Study Room 301 G",
+    "building": "Ikeda Library",
+    "imageURL": "",
+    "contact": {
+      "name": "Sherry Souktia",
+      "email": "ssouktia.emp@soka.edu"
+    },
+    "org": null,
+    "occurrenceCount": 2,
+    "occurrenceDates": [
+      "2026-12-02",
+      "2026-12-03"
+    ],
+    "lastDate": "2026-12-03"
+  },
+  {
     "name": "ELP FOG Meeting",
     "type": "Internal Meeting",
     "public": false,
@@ -312,6 +215,33 @@
     "contact": {
       "name": "Sia Tholath",
       "email": "s.tholath@soka.edu"
+    },
+    "org": null,
+    "occurrenceCount": 1,
+    "occurrenceDates": [
+      "2026-12-03"
+    ],
+    "lastDate": "2026-12-03"
+  },
+  {
+    "name": "Grad School / CDO Meeting",
+    "type": "Internal Meeting",
+    "public": false,
+    "description": "",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2026-12-03",
+    "startTime": "1:00 PM",
+    "endTime": "2:00 PM",
+    "startMin": 780,
+    "endMin": 840,
+    "allDay": false,
+    "room": "Student Affairs Large Conference Room (Ikeda 314)",
+    "building": "Ikeda Library",
+    "imageURL": "",
+    "contact": {
+      "name": "Jake Monahan",
+      "email": "jmonahan@soka.edu"
     },
     "org": null,
     "occurrenceCount": 1,
@@ -432,33 +362,6 @@
     "lastDate": "2026-12-04"
   },
   {
-    "name": "University Talk by Soka University President Suzuki",
-    "type": "Internal Meeting",
-    "public": false,
-    "description": "",
-    "extendedDescription": "",
-    "facility": false,
-    "date": "2026-12-04",
-    "startTime": "3:30 PM",
-    "endTime": "4:30 PM",
-    "startMin": 930,
-    "endMin": 990,
-    "allDay": false,
-    "room": "CUR 200",
-    "building": "",
-    "imageURL": "",
-    "contact": {
-      "name": "Hiro Sakai",
-      "email": "sakai@soka.edu"
-    },
-    "org": "President's Office",
-    "occurrenceCount": 1,
-    "occurrenceDates": [
-      "2026-12-04"
-    ],
-    "lastDate": "2026-12-04"
-  },
-  {
     "name": "Investment Office Meeting",
     "type": "Internal Meeting",
     "public": false,
@@ -486,6 +389,63 @@
     "lastDate": "2026-12-07"
   },
   {
+    "name": "Student Affairs Social Media Co Meeting",
+    "type": "Internal Meeting",
+    "public": false,
+    "description": "",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2026-12-07",
+    "startTime": "2:00 PM",
+    "endTime": "3:00 PM",
+    "startMin": 840,
+    "endMin": 900,
+    "allDay": false,
+    "room": "Student Affairs Large Conference Room (Ikeda 314)",
+    "building": "Ikeda Library",
+    "imageURL": "",
+    "contact": {
+      "name": "Melody  Murakami",
+      "email": "mmurakami@soka.edu"
+    },
+    "org": null,
+    "occurrenceCount": 2,
+    "occurrenceDates": [
+      "2026-12-07",
+      "2026-12-14"
+    ],
+    "lastDate": "2026-12-14"
+  },
+  {
+    "name": "SMC Weekly Check-in",
+    "type": "Internal Meeting",
+    "public": false,
+    "description": "",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2026-12-08",
+    "startTime": "10:45 AM",
+    "endTime": "11:45 AM",
+    "startMin": 645,
+    "endMin": 705,
+    "allDay": false,
+    "room": "CUR 218",
+    "building": "Curie Hall",
+    "imageURL": "",
+    "contact": {
+      "name": "Susan Lee",
+      "email": "sulee@soka.edu"
+    },
+    "org": "Marketing / Community Relations",
+    "occurrenceCount": 3,
+    "occurrenceDates": [
+      "2026-12-08",
+      "2026-12-15",
+      "2026-12-22"
+    ],
+    "lastDate": "2026-12-22"
+  },
+  {
     "name": "Women's Soccer End of Season Dinner",
     "type": "Internal Meeting",
     "public": false,
@@ -511,6 +471,33 @@
       "2026-12-10"
     ],
     "lastDate": "2026-12-10"
+  },
+  {
+    "name": "Investment Office Meeting",
+    "type": "Internal Meeting",
+    "public": false,
+    "description": "",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2026-12-14",
+    "startTime": "11:00 AM",
+    "endTime": "12:00 PM",
+    "startMin": 660,
+    "endMin": 720,
+    "allDay": false,
+    "room": "Founders 114",
+    "building": "",
+    "imageURL": "",
+    "contact": {
+      "name": "Eddie  Ng",
+      "email": "e.ng@soka.edu"
+    },
+    "org": null,
+    "occurrenceCount": 1,
+    "occurrenceDates": [
+      "2026-12-14"
+    ],
+    "lastDate": "2026-12-14"
   },
   {
     "name": "Ikeda Library holiday potluck lunch",
@@ -568,6 +555,33 @@
       "2027-01-24"
     ],
     "lastDate": "2027-01-24"
+  },
+  {
+    "name": "Kansai High School Group Presentation & Campus Tour",
+    "type": "Internal Meeting",
+    "public": false,
+    "description": "The Office of Admission will host Kansai High School with a brief presentation before beginning the campus tour.",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2027-02-02",
+    "startTime": "10:00 AM",
+    "endTime": "11:00 AM",
+    "startMin": 600,
+    "endMin": 660,
+    "allDay": false,
+    "room": "Founders Hall Founder's Meeting Room",
+    "building": "Founders Hall",
+    "imageURL": "",
+    "contact": {
+      "name": "Sarah  Spornick",
+      "email": "sspornick@soka.edu"
+    },
+    "org": "Admissions",
+    "occurrenceCount": 1,
+    "occurrenceDates": [
+      "2027-02-02"
+    ],
+    "lastDate": "2027-02-02"
   },
   {
     "name": "President's meeting with Kansai Soka High students",

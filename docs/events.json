@@ -1,153 +1,30 @@
 [
   {
-    "name": "Fitness Classes: Strength and Conditioning",
+    "name": "Athletic Department Reservation",
     "type": "Recreation Calendar",
-    "public": false,
-    "description": "Class Description: In this class you will learn foundational movements in the weight room coached by a strength and conditioning professional with a Master\u2019s degree in Exercise Science. Classes will be designed and guided in a safe and effective manner to achieve desired goals, prevent injuries, feel comfortable in the weight room and have fun.\n\nFitness Classes are open to all students, staff and faculty! There is no need to sign up for the class, just arrive 5 minutes before the start of class and bring some water!",
-    "extendedDescription": "",
-    "facility": false,
-    "date": "2026-11-30",
-    "startTime": "5:00 PM",
-    "endTime": "6:00 PM",
-    "startMin": 1020,
-    "endMin": 1080,
-    "allDay": false,
-    "room": "Big Weight Room",
-    "building": "Recreation Center",
-    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/111125_RECCENTER-WP-14.JPG",
-    "contact": {
-      "name": "Emma Lee",
-      "email": "emlee@soka.edu"
-    },
-    "org": "Recreation",
-    "occurrenceCount": 6,
-    "occurrenceDates": [
-      "2026-11-30",
-      "2026-12-02",
-      "2026-12-07",
-      "2026-12-09",
-      "2026-12-14",
-      "2026-12-16"
-    ],
-    "lastDate": "2026-12-16"
-  },
-  {
-    "name": "Fitness Classes: Tennis",
-    "type": "Recreation Calendar",
-    "public": false,
-    "description": "Class Description: This class is well suited for beginners and intermediate players who want to improve their tennis game overall. We usually work on fundamentals with feeding and hitting drills. We also try to emphasize learning in a fun supportive environment and incorporate match play whenever the students are able to rally and serve. If you need a tennis racquet stop by the Equipment Room, Gym 151 to rent one for the night. \n\nFitness Classes are open to all students, staff and faculty! There is no need to sign up for the class, just arrive 5 minutes before the start of class and bring some water!\n\nIf you have any other questions about Fitness Classes, feel free to email RecreationCenter@soka.edu",
-    "extendedDescription": "",
-    "facility": false,
-    "date": "2026-11-30",
-    "startTime": "7:00 PM",
-    "endTime": "8:00 PM",
-    "startMin": 1140,
-    "endMin": 1200,
-    "allDay": false,
-    "room": "Tennis Courts",
-    "building": "Recreation Center",
-    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/tennis%20class.jpg",
-    "contact": {
-      "name": "Emma Lee",
-      "email": "emlee@soka.edu"
-    },
-    "org": "Recreation",
-    "occurrenceCount": 6,
-    "occurrenceDates": [
-      "2026-11-30",
-      "2026-12-02",
-      "2026-12-07",
-      "2026-12-09",
-      "2026-12-14",
-      "2026-12-16"
-    ],
-    "lastDate": "2026-12-16"
-  },
-  {
-    "name": "The 36th Mini-Monterey Model Event",
-    "type": "Campus Events",
-    "public": false,
-    "description": "Soka students who understand Chinese or Japanese or are interested in MIIS interpretation practicum, are invited to join the Mini-Monterey Model event virtually. Hosted by the Middlebury Institute of International Studies at Monterey, the event is a collaboration among the Chinese Studies Program, Japanese Studies Program and Interpretation Practicum team. MIIS students will present in Chinese and Japanese while interpreters render their remarks into English.\n\nOpening: Moderators \u2013 Amman Hussain \u4faf\u5929\u660e & \u30b5\u30de\u30f3\u30b5\u30fb\u30ea\u30f3Samantha Lin (3 mins) \n1. Virginia Lee \u674e\u5a1c, IPD (LS 8295): \u8ba1\u8c0b\u80cc\u540e\u7684\u6587\u5316\u610f\u6db5 \nTopic: The Cultural Implications Behind Stratagems \n2. Lucas Vinet \u30eb\u30fc\u30ab\u30b9\u30fb\u30d3\u30cd\u30fc , TLM (JALA8451), \u65e5\u672c\u306e\u7a7a\u304d\u5bb6\u554f\u984c \nTopic: Japan\u2019s Vacant House Crisis\n3. Becca Bauman \u6bd5\u5c0f\u66fc, NPTS (CHLA 8520): \u4e2d\u7f8e\u4eba\u5de5\u667a\u80fd\u7684\u7ade\u4e89 \nTopic: US-China AI Competition \n4. Jiayin Shen\u30b7\u30f3 \u30ab\u30aa \u6c88\u4f73\u97f3, CI+ TLM (JALA 8451) \u65e5\u672c\u3067\u50cd\u304f\u5916\u56fd\u4eba \u2015 \u4eba\u624b\u4e0d\u8db3\u3092\u3069\u3046\u88dc\u3046\u304b Topic: Foreign Workers in Japan: How Can They Help Ease Labor Shortages?\n5. Kiana Kelsey \u65a7\u5d0e\u5a1c, IPD (CHLA 8520): \u53f0\u65e5\u97e9\u653f\u5e9c\u56e0\u5e94\u79fb\u6c11\u73b0\u8c61\u5236\u5b9a\u76f8\u5173\u653f\u7b56\nTopic: Taiwan, Japan, and South Korea Formulate Policies to Address Migration Trends \n6. Michael Kim \u30de\u30a4\u30b1\u30eb\u30fb\u30ad\u30e0, IPD (JALA8314): \u4eba\u306e\u5f62\u3092\u3057\u305f\u30ed\u30dc\u30c3\u30c8\u3068\u3053\u308c\u304b\u3089\u306e\u7d4c\u6e08 \nTopic: Built in Our Image \n7. Amman Hussain \u4faf\u5929\u660e,NPTS (CHLA 8393), \u4e00\u5e26\u4e00\u8def\u201c\u65b0\u4e1d\u8def\u201d\u7684\u610f\u8c61\nTopic: The Imagery of New Silk Road\n8. Michelle Lee \u30df\u30b7\u30a7\u30eb\u30fb\u30ea\u30fc, TLM (JALA8314): K-POP\u30d5\u30a1\u30f3\u304b\u3089\u898b\u305f\u65e5\u672c\u306e\u30a2\u30a4\u30c9\u30eb\u6587\u5316 Topic: Japanese Idol Culture Through the Eyes of a K-pop Fan\n9. Dylan Miars \u99ac\u5f37\u9748, NPTS, (CHLA 8393): \u5169\u689d\u91cf\u5b50\u8def\uff1a\u77db\u76fe\u9084\u662f\u5916\u4ea4\u6a5f\u6703\uff1f \nTopic: The Two Quantum Paths: Conflict or Opportunity for Diplomacy? \n10. Makena Riley \u674e\u7f8e\u5a1c NPTS (CHLA 8393): \u901a\u8fc7\u6d41\u884c\u6587\u5316\u89c6\u89d2\u770b\u4f20\u7edf\u4e2d\u534e\u6587\u5316 \nTopic: Traditional Chinese Culture through the Lens of Pop Culture",
-    "extendedDescription": "<p><a class=\"open_in_new_tab\" href=\"https://middlebury.zoom.us/j/95899444698?pwd=xKI7bhUPMBsvzkYCHr6esO8CA3tlGz.1\">ZOOM LINK</a>View the event <a class=\"open_in_new_tab\" href=\"https://soka.box.com/s/kuy1ms3tek0baiwovpeo2wjxtqa1qm6j\">Flyer</a></p>",
-    "facility": false,
-    "date": "2026-12-01",
-    "startTime": "12:00 PM",
-    "endTime": "1:30 PM",
-    "startMin": 720,
-    "endMin": 810,
-    "allDay": false,
-    "room": "Virtual",
-    "building": "",
-    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/Screenshot%202026-11-20%20at%2011.16.58%E2%80%AFAM.png",
-    "contact": {
-      "name": "Jinhuei Enya Dai, Ph.D.",
-      "email": "jdai@middlebury.edu"
-    },
-    "org": "Marketing / Community Relations",
-    "occurrenceCount": 1,
-    "occurrenceDates": [
-      "2026-12-01"
-    ],
-    "lastDate": "2026-12-01"
-  },
-  {
-    "name": "ASB Seminar #4",
-    "type": "Campus Events",
     "public": false,
     "description": "",
     "extendedDescription": "",
     "facility": false,
-    "date": "2026-12-01",
-    "startTime": "5:00 PM",
-    "endTime": "6:30 PM",
-    "startMin": 1020,
-    "endMin": 1110,
+    "date": "2026-12-02",
+    "startTime": "9:00 AM",
+    "endTime": "10:00 AM",
+    "startMin": 540,
+    "endMin": 600,
     "allDay": false,
-    "room": "Student Affairs Large Conference Room (Ikeda 314)",
-    "building": "Ikeda Library",
-    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/r3_image_upload_2381590_2026_ASB_Seminar_Banners_4jpg_c12382f3-b99d-499d-b480-eeeae3ad1c42_810174739.jpeg",
-    "contact": {
-      "name": "Sia Tholath",
-      "email": "s.tholath@soka.edu"
-    },
-    "org": "Student Affairs",
-    "occurrenceCount": 1,
-    "occurrenceDates": [
-      "2026-12-01"
-    ],
-    "lastDate": "2026-12-01"
-  },
-  {
-    "name": "Fitness Classes: Tabata",
-    "type": "Campus Events",
-    "public": false,
-    "description": "Class Description: Tabata is a style of cardio conditioning with 20 seconds of maximum effort, followed by 10 seconds of rest for 4 minutes. We will start with a warm-up, do several intervals and end with a cool down. Good for endurance! \n\nFitness Classes are open to all students, staff and faculty! There is no need to sign up for the class, just arrive 5 minutes before the start of class and bring some water! You are welcome to bring your own equipment, yoga mat or tennis racket but if you do not have your own equipment, you are welcome to check the equipment out from the Rec Office, Gym 151.",
-    "extendedDescription": "",
-    "facility": false,
-    "date": "2026-12-01",
-    "startTime": "5:00 PM",
-    "endTime": "5:50 PM",
-    "startMin": 1020,
-    "endMin": 1070,
-    "allDay": false,
-    "room": "Aerobics Room",
+    "room": "Gymnasium",
     "building": "Recreation Center",
-    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/111125_FITNESSCLASS-AM-7.jpg",
+    "imageURL": "",
     "contact": {
       "name": "Emma Lee",
       "email": "emlee@soka.edu"
     },
-    "org": "Recreation",
-    "occurrenceCount": 6,
+    "org": "Athletics",
+    "occurrenceCount": 1,
     "occurrenceDates": [
-      "2026-12-01",
-      "2026-12-03",
-      "2026-12-08",
-      "2026-12-10",
-      "2026-12-15",
-      "2026-12-17"
+      "2026-12-02"
     ],
-    "lastDate": "2026-12-17"
+    "lastDate": "2026-12-02"
   },
   {
     "name": "Sustainability Dialogue on Campus",
@@ -175,6 +52,68 @@
       "2026-12-02"
     ],
     "lastDate": "2026-12-02"
+  },
+  {
+    "name": "Fitness Classes: Strength and Conditioning",
+    "type": "Recreation Calendar",
+    "public": false,
+    "description": "Class Description: In this class you will learn foundational movements in the weight room coached by a strength and conditioning professional with a Master\u2019s degree in Exercise Science. Classes will be designed and guided in a safe and effective manner to achieve desired goals, prevent injuries, feel comfortable in the weight room and have fun.\n\nFitness Classes are open to all students, staff and faculty! There is no need to sign up for the class, just arrive 5 minutes before the start of class and bring some water!",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2026-12-02",
+    "startTime": "5:00 PM",
+    "endTime": "6:00 PM",
+    "startMin": 1020,
+    "endMin": 1080,
+    "allDay": false,
+    "room": "Big Weight Room",
+    "building": "Recreation Center",
+    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/111125_RECCENTER-WP-14.JPG",
+    "contact": {
+      "name": "Emma Lee",
+      "email": "emlee@soka.edu"
+    },
+    "org": "Recreation",
+    "occurrenceCount": 5,
+    "occurrenceDates": [
+      "2026-12-02",
+      "2026-12-07",
+      "2026-12-09",
+      "2026-12-14",
+      "2026-12-16"
+    ],
+    "lastDate": "2026-12-16"
+  },
+  {
+    "name": "Fitness Classes: Tennis",
+    "type": "Recreation Calendar",
+    "public": false,
+    "description": "Class Description: This class is well suited for beginners and intermediate players who want to improve their tennis game overall. We usually work on fundamentals with feeding and hitting drills. We also try to emphasize learning in a fun supportive environment and incorporate match play whenever the students are able to rally and serve. If you need a tennis racquet stop by the Equipment Room, Gym 151 to rent one for the night. \n\nFitness Classes are open to all students, staff and faculty! There is no need to sign up for the class, just arrive 5 minutes before the start of class and bring some water!\n\nIf you have any other questions about Fitness Classes, feel free to email RecreationCenter@soka.edu",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2026-12-02",
+    "startTime": "6:30 PM",
+    "endTime": "7:30 PM",
+    "startMin": 1110,
+    "endMin": 1170,
+    "allDay": false,
+    "room": "Tennis Courts",
+    "building": "Recreation Center",
+    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/tennis%20class.jpg",
+    "contact": {
+      "name": "Emma Lee",
+      "email": "emlee@soka.edu"
+    },
+    "org": "Recreation",
+    "occurrenceCount": 5,
+    "occurrenceDates": [
+      "2026-12-02",
+      "2026-12-07",
+      "2026-12-09",
+      "2026-12-14",
+      "2026-12-16"
+    ],
+    "lastDate": "2026-12-16"
   },
   {
     "name": "Scholars Peak Dog Toy Making",
@@ -270,8 +209,8 @@
     "startMin": 960,
     "endMin": 1080,
     "allDay": false,
-    "room": "Curie 3rd-Floor Lounge",
-    "building": "",
+    "room": null,
+    "building": null,
     "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/Screenshot%202026-11-30%20at%202.54.05%E2%80%AFPM.png",
     "contact": {
       "name": "Janna Skye",
@@ -283,6 +222,37 @@
       "2026-12-03"
     ],
     "lastDate": "2026-12-03"
+  },
+  {
+    "name": "Fitness Classes: Tabata",
+    "type": "Campus Events",
+    "public": false,
+    "description": "Class Description: Tabata is a style of cardio conditioning with 20 seconds of maximum effort, followed by 10 seconds of rest for 4 minutes. We will start with a warm-up, do several intervals and end with a cool down. Good for endurance! \n\nFitness Classes are open to all students, staff and faculty! There is no need to sign up for the class, just arrive 5 minutes before the start of class and bring some water! You are welcome to bring your own equipment, yoga mat or tennis racket but if you do not have your own equipment, you are welcome to check the equipment out from the Rec Office, Gym 151.",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2026-12-03",
+    "startTime": "5:00 PM",
+    "endTime": "5:50 PM",
+    "startMin": 1020,
+    "endMin": 1070,
+    "allDay": false,
+    "room": "Aerobics Room",
+    "building": "Recreation Center",
+    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/111125_FITNESSCLASS-AM-7.jpg",
+    "contact": {
+      "name": "Emma Lee",
+      "email": "emlee@soka.edu"
+    },
+    "org": "Recreation",
+    "occurrenceCount": 5,
+    "occurrenceDates": [
+      "2026-12-03",
+      "2026-12-08",
+      "2026-12-10",
+      "2026-12-15",
+      "2026-12-17"
+    ],
+    "lastDate": "2026-12-17"
   },
   {
     "name": "Fitness Classes: Yoga",
@@ -370,6 +340,30 @@
     "lastDate": "2026-12-03"
   },
   {
+    "name": "The Evolution of Mass Spectrometry and PFAS Detection",
+    "type": "Academic Events and Reservations (Undergraduate)",
+    "public": true,
+    "description": "Rick Phillips, Technical Sales Specialist at Thermo Fisher Scientific, will discuss the history of mass spectrometry and its emerging applications in PFAS detection in air and water, followed by an interactive Q&A session.",
+    "extendedDescription": "<p>Event <a class=\"open_in_new_tab\" href=\"https://soka.box.com/s/pbk2jw634b8oath4rdb8wid18j8h8b3t\">Flyer</a></p>",
+    "facility": false,
+    "date": "2026-12-04",
+    "startTime": "12:00 PM",
+    "endTime": "1:30 PM",
+    "startMin": 720,
+    "endMin": 810,
+    "allDay": false,
+    "room": "CUR 200",
+    "building": "",
+    "imageURL": "",
+    "contact": null,
+    "org": "Academic Affairs",
+    "occurrenceCount": 1,
+    "occurrenceDates": [
+      "2026-12-04"
+    ],
+    "lastDate": "2026-12-04"
+  },
+  {
     "name": "Study Abroad Pre-Departure Meeting",
     "type": "Academic Events and Reservations (Undergraduate)",
     "public": true,
@@ -390,6 +384,33 @@
       "email": "kjorgensen@soka.edu"
     },
     "org": "Academic Affairs",
+    "occurrenceCount": 1,
+    "occurrenceDates": [
+      "2026-12-04"
+    ],
+    "lastDate": "2026-12-04"
+  },
+  {
+    "name": "University Talk by President Mika Suzuki",
+    "type": "Campus Events",
+    "public": false,
+    "description": "All students, faculty and staff are invite d to a University Talk with Mika Suzuki, president of Soka University in Japan, who will reflect on her journey through Soka education and law, as well as the enduring significance of the founding spirit that unites our two universities.\n\u200a\n\"Opening Up New Possibilities: My Journey in Soka Education and Law, and the Founding Spirit of Soka University\"\n\nA graduate of Soka University\u2019s Faculty of Law, President Suzuki earned her Master of Laws from Indiana University and practiced law in Japan and the United States, including at White & Case LLP. She joined Soka University Law School as a professor in 2010 and served as dean of the Faculty of Law and vice president of Soka University before becoming president of the university in 2025.",
+    "extendedDescription": "<p><a class=\"open_in_new_tab\" href=\"https://soka.box.com/s/uckmkc06unfm23tbh468ej1nzn7rqzog\">Event Flyer</a></p>",
+    "facility": false,
+    "date": "2026-12-04",
+    "startTime": "3:30 PM",
+    "endTime": "4:30 PM",
+    "startMin": 930,
+    "endMin": 990,
+    "allDay": false,
+    "room": "CUR 200",
+    "building": "",
+    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/Mika%20Suzuki.jpg",
+    "contact": {
+      "name": "Hiro Sakai",
+      "email": "sakai@soka.edu"
+    },
+    "org": "President's Office",
     "occurrenceCount": 1,
     "occurrenceDates": [
       "2026-12-04"
@@ -449,6 +470,33 @@
       "2026-12-04"
     ],
     "lastDate": "2026-12-04"
+  },
+  {
+    "name": "Josho Daiko",
+    "type": "Performing Arts Center",
+    "public": false,
+    "description": "",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2026-12-05",
+    "startTime": "2:00 PM",
+    "endTime": "4:00 PM",
+    "startMin": 840,
+    "endMin": 960,
+    "allDay": false,
+    "room": "Performing Arts Center Concert Hall",
+    "building": "Performing Arts Center",
+    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/josho.jpg",
+    "contact": {
+      "name": "Gabriella De Paiva Barbosa Marttuci",
+      "email": "g.marttuci@soka.edu"
+    },
+    "org": "Soka Performing Arts Center",
+    "occurrenceCount": 1,
+    "occurrenceDates": [
+      "2026-12-05"
+    ],
+    "lastDate": "2026-12-05"
   },
   {
     "name": "EMBRAZANDO 4.0",
@@ -879,11 +927,11 @@
     "lastDate": "2026-12-11"
   },
   {
-    "name": "Fall 2026 SUA Student Recital",
+    "name": "Soka University Student Recital",
     "type": "Academic Events and Reservations (Undergraduate)",
     "public": true,
-    "description": "Student recital featuring the SUA concert band, percussion ensembles, and advanced chamber and jazz ensembles along with advanced student soloists and vocalists and student composers and songwriters.",
-    "extendedDescription": "",
+    "description": "Join us for an inspiring evening of student musicianship, featuring the SUA Concert Band, Soka Singers, student composers and songwriters, and student soloists and ensembles.",
+    "extendedDescription": "<p>Event <a class=\"open_in_new_tab\" href=\"https://soka.box.com/s/it722raar4ai2twg3t9ua70mjy290sqp\">Flyer</a></p>",
     "facility": false,
     "date": "2026-12-11",
     "startTime": "7:00 PM",
@@ -893,7 +941,7 @@
     "allDay": false,
     "room": "Performing Arts Center Concert Hall",
     "building": "Performing Arts Center",
-    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/Student%20recital.png",
+    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/Screenshot%202026-12-01%20at%205.12.48%E2%80%AFPM.png",
     "contact": null,
     "org": "Academic Affairs",
     "occurrenceCount": 1,
