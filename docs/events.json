@@ -1,148 +1,5 @@
 [
   {
-    "name": "Athletic Department Reservation",
-    "type": "Recreation Calendar",
-    "public": false,
-    "description": "",
-    "extendedDescription": "",
-    "facility": false,
-    "date": "2026-12-02",
-    "startTime": "9:00 AM",
-    "endTime": "10:00 AM",
-    "startMin": 540,
-    "endMin": 600,
-    "allDay": false,
-    "room": "Gymnasium",
-    "building": "Recreation Center",
-    "imageURL": "",
-    "contact": {
-      "name": "Emma Lee",
-      "email": "emlee@soka.edu"
-    },
-    "org": "Athletics",
-    "occurrenceCount": 1,
-    "occurrenceDates": [
-      "2026-12-02"
-    ],
-    "lastDate": "2026-12-02"
-  },
-  {
-    "name": "Sustainability Dialogue on Campus",
-    "type": "Student Organization Event",
-    "public": false,
-    "description": "We wish to introduce sustainability educators and their initiatives to the campus community, take their feedback and suggestions for what they would like to see as sustainable initiatives, and tell them how they can contribute to it. We would also like to raise awareness regarding the loss of cutlery equipment from the cafeteria.",
-    "extendedDescription": "",
-    "facility": false,
-    "date": "2026-12-02",
-    "startTime": "11:30 AM",
-    "endTime": "1:30 PM",
-    "startMin": 690,
-    "endMin": 810,
-    "allDay": false,
-    "room": "Dining Hall Patio 1",
-    "building": "",
-    "imageURL": "",
-    "contact": {
-      "name": "Jake Monahan",
-      "email": "jmonahan@soka.edu"
-    },
-    "org": "Student Organizations",
-    "occurrenceCount": 1,
-    "occurrenceDates": [
-      "2026-12-02"
-    ],
-    "lastDate": "2026-12-02"
-  },
-  {
-    "name": "Fitness Classes: Strength and Conditioning",
-    "type": "Recreation Calendar",
-    "public": false,
-    "description": "Class Description: In this class you will learn foundational movements in the weight room coached by a strength and conditioning professional with a Master\u2019s degree in Exercise Science. Classes will be designed and guided in a safe and effective manner to achieve desired goals, prevent injuries, feel comfortable in the weight room and have fun.\n\nFitness Classes are open to all students, staff and faculty! There is no need to sign up for the class, just arrive 5 minutes before the start of class and bring some water!",
-    "extendedDescription": "",
-    "facility": false,
-    "date": "2026-12-02",
-    "startTime": "5:00 PM",
-    "endTime": "6:00 PM",
-    "startMin": 1020,
-    "endMin": 1080,
-    "allDay": false,
-    "room": "Big Weight Room",
-    "building": "Recreation Center",
-    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/111125_RECCENTER-WP-14.JPG",
-    "contact": {
-      "name": "Emma Lee",
-      "email": "emlee@soka.edu"
-    },
-    "org": "Recreation",
-    "occurrenceCount": 5,
-    "occurrenceDates": [
-      "2026-12-02",
-      "2026-12-07",
-      "2026-12-09",
-      "2026-12-14",
-      "2026-12-16"
-    ],
-    "lastDate": "2026-12-16"
-  },
-  {
-    "name": "Fitness Classes: Tennis",
-    "type": "Recreation Calendar",
-    "public": false,
-    "description": "Class Description: This class is well suited for beginners and intermediate players who want to improve their tennis game overall. We usually work on fundamentals with feeding and hitting drills. We also try to emphasize learning in a fun supportive environment and incorporate match play whenever the students are able to rally and serve. If you need a tennis racquet stop by the Equipment Room, Gym 151 to rent one for the night. \n\nFitness Classes are open to all students, staff and faculty! There is no need to sign up for the class, just arrive 5 minutes before the start of class and bring some water!\n\nIf you have any other questions about Fitness Classes, feel free to email RecreationCenter@soka.edu",
-    "extendedDescription": "",
-    "facility": false,
-    "date": "2026-12-02",
-    "startTime": "6:30 PM",
-    "endTime": "7:30 PM",
-    "startMin": 1110,
-    "endMin": 1170,
-    "allDay": false,
-    "room": "Tennis Courts",
-    "building": "Recreation Center",
-    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/tennis%20class.jpg",
-    "contact": {
-      "name": "Emma Lee",
-      "email": "emlee@soka.edu"
-    },
-    "org": "Recreation",
-    "occurrenceCount": 5,
-    "occurrenceDates": [
-      "2026-12-02",
-      "2026-12-07",
-      "2026-12-09",
-      "2026-12-14",
-      "2026-12-16"
-    ],
-    "lastDate": "2026-12-16"
-  },
-  {
-    "name": "Scholars Peak Dog Toy Making",
-    "type": "Campus Events",
-    "public": true,
-    "description": "Join Scholars Peak to make dog toys for dogs in need! The dog toys will be given to dogs at the Pet Adoption Center of Orange County following the event. Join us for snacks, company, and crafting for a cause!",
-    "extendedDescription": "<p>Event <a class=\"open_in_new_tab\" href=\"https://soka.box.com/s/zoe53lfu6zqjm5efw3ubodwszojogtap\">Flyer</a></p>",
-    "facility": false,
-    "date": "2026-12-02",
-    "startTime": "6:30 PM",
-    "endTime": "8:00 PM",
-    "startMin": 1110,
-    "endMin": 1200,
-    "allDay": false,
-    "room": "Lion's Den",
-    "building": "Student Center",
-    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/IMG_0611.jpeg",
-    "contact": {
-      "name": "Alexa Girouard",
-      "email": "agirouard@soka.edu"
-    },
-    "org": "Residential Life",
-    "occurrenceCount": 1,
-    "occurrenceDates": [
-      "2026-12-02"
-    ],
-    "lastDate": "2026-12-02"
-  },
-  {
     "name": "December Dialogue Buddies",
     "type": "Campus Events",
     "public": true,
@@ -553,6 +410,36 @@
     "lastDate": "2026-12-06"
   },
   {
+    "name": "Fitness Classes: Strength and Conditioning",
+    "type": "Recreation Calendar",
+    "public": false,
+    "description": "Class Description: In this class you will learn foundational movements in the weight room coached by a strength and conditioning professional with a Master\u2019s degree in Exercise Science. Classes will be designed and guided in a safe and effective manner to achieve desired goals, prevent injuries, feel comfortable in the weight room and have fun.\n\nFitness Classes are open to all students, staff and faculty! There is no need to sign up for the class, just arrive 5 minutes before the start of class and bring some water!",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2026-12-07",
+    "startTime": "5:00 PM",
+    "endTime": "6:00 PM",
+    "startMin": 1020,
+    "endMin": 1080,
+    "allDay": false,
+    "room": "Big Weight Room",
+    "building": "Recreation Center",
+    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/111125_RECCENTER-WP-14.JPG",
+    "contact": {
+      "name": "Emma Lee",
+      "email": "emlee@soka.edu"
+    },
+    "org": "Recreation",
+    "occurrenceCount": 4,
+    "occurrenceDates": [
+      "2026-12-07",
+      "2026-12-09",
+      "2026-12-14",
+      "2026-12-16"
+    ],
+    "lastDate": "2026-12-16"
+  },
+  {
     "name": "Office Inter-Program Holiday Party",
     "type": "Campus Events",
     "public": true,
@@ -632,6 +519,36 @@
       "2026-12-07"
     ],
     "lastDate": "2026-12-07"
+  },
+  {
+    "name": "Fitness Classes: Tennis",
+    "type": "Recreation Calendar",
+    "public": false,
+    "description": "Class Description: This class is well suited for beginners and intermediate players who want to improve their tennis game overall. We usually work on fundamentals with feeding and hitting drills. We also try to emphasize learning in a fun supportive environment and incorporate match play whenever the students are able to rally and serve. If you need a tennis racquet stop by the Equipment Room, Gym 151 to rent one for the night. \n\nFitness Classes are open to all students, staff and faculty! There is no need to sign up for the class, just arrive 5 minutes before the start of class and bring some water!\n\nIf you have any other questions about Fitness Classes, feel free to email RecreationCenter@soka.edu",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2026-12-07",
+    "startTime": "7:00 PM",
+    "endTime": "8:00 PM",
+    "startMin": 1140,
+    "endMin": 1200,
+    "allDay": false,
+    "room": "Tennis Courts",
+    "building": "Recreation Center",
+    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/tennis%20class.jpg",
+    "contact": {
+      "name": "Emma Lee",
+      "email": "emlee@soka.edu"
+    },
+    "org": "Recreation",
+    "occurrenceCount": 4,
+    "occurrenceDates": [
+      "2026-12-07",
+      "2026-12-09",
+      "2026-12-14",
+      "2026-12-16"
+    ],
+    "lastDate": "2026-12-16"
   },
   {
     "name": "B2B Presents: Soka Solutions!",
@@ -815,6 +732,33 @@
     "lastDate": "2026-12-10"
   },
   {
+    "name": "Toy Drive: Donation Sorting",
+    "type": "Student Organization Event",
+    "public": false,
+    "description": "Join us in spreading holiday joy by helping sort and organize donations collected through our Toy Drive! Volunteers will help organize donations and prepare gifts for distribution to children and families in need through Laura's House.",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2026-12-10",
+    "startTime": "6:00 PM",
+    "endTime": "7:00 PM",
+    "startMin": 1080,
+    "endMin": 1140,
+    "allDay": false,
+    "room": "Lion's Den",
+    "building": "Student Center",
+    "imageURL": "",
+    "contact": {
+      "name": "Jake Monahan",
+      "email": "jmonahan@soka.edu"
+    },
+    "org": "Student Organizations",
+    "occurrenceCount": 1,
+    "occurrenceDates": [
+      "2026-12-10"
+    ],
+    "lastDate": "2026-12-10"
+  },
+  {
     "name": "Community Relations Tour (Middle School students)",
     "type": "Campus Events",
     "public": true,
@@ -835,6 +779,33 @@
       "email": "mcardenasdance@soka.edu"
     },
     "org": "Marketing / Community Relations",
+    "occurrenceCount": 1,
+    "occurrenceDates": [
+      "2026-12-11"
+    ],
+    "lastDate": "2026-12-11"
+  },
+  {
+    "name": "ELP Wellness Day",
+    "type": "Campus Events",
+    "public": false,
+    "description": "Collab with Fridays on the Green and Counseling Services",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2026-12-11",
+    "startTime": "11:30 AM",
+    "endTime": "1:30 PM",
+    "startMin": 690,
+    "endMin": 810,
+    "allDay": false,
+    "room": "SC 401",
+    "building": "Student Center",
+    "imageURL": "",
+    "contact": {
+      "name": "Sia Tholath",
+      "email": "s.tholath@soka.edu"
+    },
+    "org": "Student Affairs",
     "occurrenceCount": 1,
     "occurrenceDates": [
       "2026-12-11"
@@ -949,6 +920,60 @@
       "2026-12-11"
     ],
     "lastDate": "2026-12-11"
+  },
+  {
+    "name": "Class of 2030: Cozy Winter Night event",
+    "type": "Student Organization Event",
+    "public": false,
+    "description": "Let's relieve stress together and replenish energy before the last week of our very first semester with classmates! You'll get to decorate your original holiday stocking and put snacks in it, as well as enjoy some mini-games: a music intro quiz and musical chairs!\n\nFor class on 2030 ONLY!",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2026-12-12",
+    "startTime": "7:00 PM",
+    "endTime": "8:30 PM",
+    "startMin": 1140,
+    "endMin": 1230,
+    "allDay": false,
+    "room": "Lion's Den",
+    "building": "Student Center",
+    "imageURL": "",
+    "contact": {
+      "name": "Jake Monahan",
+      "email": "jmonahan@soka.edu"
+    },
+    "org": "Student Organizations",
+    "occurrenceCount": 1,
+    "occurrenceDates": [
+      "2026-12-12"
+    ],
+    "lastDate": "2026-12-12"
+  },
+  {
+    "name": "Boba Write-In",
+    "type": "Academic Events and Reservations (Undergraduate)",
+    "public": true,
+    "description": "Annual end-of-semester boba write-in event.",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2026-12-13",
+    "startTime": "1:00 PM",
+    "endTime": "5:00 PM",
+    "startMin": 780,
+    "endMin": 1020,
+    "allDay": false,
+    "room": "Writing Center",
+    "building": "Ikeda Library",
+    "imageURL": "",
+    "contact": {
+      "name": "Cheryl Meyer",
+      "email": "cmeyer@soka.edu"
+    },
+    "org": "Writing Center",
+    "occurrenceCount": 1,
+    "occurrenceDates": [
+      "2026-12-13"
+    ],
+    "lastDate": "2026-12-13"
   },
   {
     "name": "Celtic Christmas",
@@ -1070,6 +1095,33 @@
     "imageURL": "",
     "contact": null,
     "org": null,
+    "occurrenceCount": 1,
+    "occurrenceDates": [
+      "2026-12-15"
+    ],
+    "lastDate": "2026-12-15"
+  },
+  {
+    "name": "Founders Gallery Closed",
+    "type": "Campus Events",
+    "public": false,
+    "description": "Founders Gallery is closed today, but will reopen tomorrow, 12/16, returning to regular visiting hours 9AM - 5PM. \n\nFounders Gallery and Soka University will be closed for the holiday break from December 24, 2026 - January 1, 2027.",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2026-12-15",
+    "startTime": "9:00 AM",
+    "endTime": "5:00 PM",
+    "startMin": 540,
+    "endMin": 1020,
+    "allDay": false,
+    "room": "Founders 1st Floor Art Gallery",
+    "building": "Founders Hall",
+    "imageURL": "",
+    "contact": {
+      "name": "Carin Rodgers-Bronstein",
+      "email": "crodgersbronstein@soka.edu"
+    },
+    "org": "Marketing / Community Relations",
     "occurrenceCount": 1,
     "occurrenceDates": [
       "2026-12-15"
@@ -2024,35 +2076,6 @@
     "lastDate": "2027-02-12"
   },
   {
-    "name": "Wisdom, Courage, and Compassion Workshop Series",
-    "type": "Campus Events",
-    "public": false,
-    "description": "",
-    "extendedDescription": "",
-    "facility": false,
-    "date": "2027-02-12",
-    "startTime": "12:00 PM",
-    "endTime": "1:30 PM",
-    "startMin": 720,
-    "endMin": 810,
-    "allDay": false,
-    "room": "Student Affairs Lobby",
-    "building": "Ikeda Library",
-    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/050126_DEI-COMPASSION-SA-9.jpg",
-    "contact": {
-      "name": "Kaitlyn Bourdelais",
-      "email": "kbourdelais@soka.edu"
-    },
-    "org": "Diversity, Equity, and Inclusion",
-    "occurrenceCount": 3,
-    "occurrenceDates": [
-      "2027-02-12",
-      "2027-03-05",
-      "2027-05-07"
-    ],
-    "lastDate": "2027-05-07"
-  },
-  {
     "name": "Valentine's Day Dance",
     "type": "Student Organization Event",
     "public": false,
@@ -2078,6 +2101,33 @@
       "2027-02-12"
     ],
     "lastDate": "2027-02-12"
+  },
+  {
+    "name": "Human Rights Day: Presented by UNA",
+    "type": "Student Organization Event",
+    "public": false,
+    "description": "Join UNA Soka in recognizing Human Rights Day through an engaging discussion on human rights, dignity, and equality. Hear from invited speakers, explore current human rights issues, and discuss how students and communities can contribute to promoting and protecting human rights. Come listen, share your perspective, and join the conversation!",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2027-02-13",
+    "startTime": "2:00 PM",
+    "endTime": "5:00 PM",
+    "startMin": 840,
+    "endMin": 1020,
+    "allDay": false,
+    "room": "Athenaeum Indoor Main Room",
+    "building": "Athenaeum",
+    "imageURL": "",
+    "contact": {
+      "name": "Jake Monahan",
+      "email": "jmonahan@soka.edu"
+    },
+    "org": "Student Organizations",
+    "occurrenceCount": 1,
+    "occurrenceDates": [
+      "2027-02-13"
+    ],
+    "lastDate": "2027-02-13"
   },
   {
     "name": "Mavis Staples",
@@ -2129,6 +2179,35 @@
       "2027-02-15"
     ],
     "lastDate": "2027-02-15"
+  },
+  {
+    "name": "Wisdom, Courage, and Compassion Workshop Series",
+    "type": "Campus Events",
+    "public": false,
+    "description": "",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2027-02-19",
+    "startTime": "12:00 PM",
+    "endTime": "1:30 PM",
+    "startMin": 720,
+    "endMin": 810,
+    "allDay": false,
+    "room": "Student Affairs Lobby",
+    "building": "Ikeda Library",
+    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/050126_DEI-COMPASSION-SA-9.jpg",
+    "contact": {
+      "name": "Kaitlyn Bourdelais",
+      "email": "kbourdelais@soka.edu"
+    },
+    "org": "Diversity, Equity, and Inclusion",
+    "occurrenceCount": 3,
+    "occurrenceDates": [
+      "2027-02-19",
+      "2027-03-26",
+      "2027-04-30"
+    ],
+    "lastDate": "2027-04-30"
   },
   {
     "name": "Orange County Youth Symphony &amp; String Ensemble Winter Concert",
@@ -2315,6 +2394,33 @@
       "2027-03-04"
     ],
     "lastDate": "2027-03-04"
+  },
+  {
+    "name": "This Week in Culture - Fashion Show",
+    "type": "Campus Events",
+    "public": true,
+    "description": "",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2027-03-05",
+    "startTime": "4:00 PM",
+    "endTime": "6:00 PM",
+    "startMin": 960,
+    "endMin": 1080,
+    "allDay": false,
+    "room": "Black Box Theatre",
+    "building": "Performing Arts Center",
+    "imageURL": "",
+    "contact": {
+      "name": "Robert Duran",
+      "email": "r.duran@soka.edu"
+    },
+    "org": "Student Affairs",
+    "occurrenceCount": 1,
+    "occurrenceDates": [
+      "2027-03-05"
+    ],
+    "lastDate": "2027-03-05"
   },
   {
     "name": "A Beethoven Celebration with Dr. Wan-Chin Chang",
@@ -3804,7 +3910,7 @@
     "lastDate": "2027-10-18"
   },
   {
-    "name": "Discover Soka Open House",
+    "name": "2027 Discover Soka Open House",
     "type": "Campus Events",
     "public": true,
     "description": "Soka University's Office of Admissions annual open house invites prospective high school students, counselors, and their guests to explore the university's distinctive liberal arts education. Attendees have the opportunity to engage with faculty, staff, and current students while learning about academic programs, campus life, admissions, and the unique values that define the Soka experience.",
