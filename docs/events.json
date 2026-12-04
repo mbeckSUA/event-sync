@@ -1,202 +1,5 @@
 [
   {
-    "name": "December Dialogue Buddies",
-    "type": "Campus Events",
-    "public": true,
-    "description": "Students, staff, and faculty are invited to engage in conversations on meaningful topics during lunch.",
-    "extendedDescription": "",
-    "facility": false,
-    "date": "2026-12-03",
-    "startTime": "12:00 PM",
-    "endTime": "1:00 PM",
-    "startMin": 720,
-    "endMin": 780,
-    "allDay": false,
-    "room": "Dining Hall",
-    "building": "Student Center",
-    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/091426_DIALOGUE-BUDDIES-WP-01.jpg",
-    "contact": {
-      "name": "Kaitlyn Bourdelais",
-      "email": "kbourdelais@soka.edu"
-    },
-    "org": "Diversity, Equity, and Inclusion",
-    "occurrenceCount": 1,
-    "occurrenceDates": [
-      "2026-12-03"
-    ],
-    "lastDate": "2026-12-03"
-  },
-  {
-    "name": "Spirit of the Season! Laguna Beach Unified Vocal Music",
-    "type": "Campus Events",
-    "public": false,
-    "description": "PRIVATE: This is the holding  area for the Elementary School performers in the LBUSD vocal concert (100 of them).",
-    "extendedDescription": "",
-    "facility": false,
-    "date": "2026-12-03",
-    "startTime": "2:00 PM",
-    "endTime": "11:00 PM",
-    "startMin": 840,
-    "endMin": 1380,
-    "allDay": false,
-    "room": "Black Box Theatre",
-    "building": "Performing Arts Center",
-    "imageURL": "",
-    "contact": {
-      "name": "Renee Bodie",
-      "email": "rbodie@soka.edu"
-    },
-    "org": "Soka Performing Arts Center",
-    "occurrenceCount": 1,
-    "occurrenceDates": [
-      "2026-12-03"
-    ],
-    "lastDate": "2026-12-03"
-  },
-  {
-    "name": "Faculty Happy Hour",
-    "type": "Academic Events and Reservations (Undergraduate)",
-    "public": true,
-    "description": "Please join us for our Faculty Happy Hour on Thursday, December 3rd from 4:00 to 6:00 PM in the Curie Faculty Lounge.",
-    "extendedDescription": "<p><a class=\"open_in_new_tab\" href=\"https://soka.box.com/s/v0ggsq54dseoe29d4qw6s1ryouurngtd\">Flyer</a></p>",
-    "facility": false,
-    "date": "2026-12-03",
-    "startTime": "4:00 PM",
-    "endTime": "6:00 PM",
-    "startMin": 960,
-    "endMin": 1080,
-    "allDay": false,
-    "room": null,
-    "building": null,
-    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/Screenshot%202026-11-30%20at%202.54.05%E2%80%AFPM.png",
-    "contact": {
-      "name": "Janna Skye",
-      "email": "jskye@soka.edu"
-    },
-    "org": "Academic Affairs",
-    "occurrenceCount": 1,
-    "occurrenceDates": [
-      "2026-12-03"
-    ],
-    "lastDate": "2026-12-03"
-  },
-  {
-    "name": "Fitness Classes: Tabata",
-    "type": "Campus Events",
-    "public": false,
-    "description": "Class Description: Tabata is a style of cardio conditioning with 20 seconds of maximum effort, followed by 10 seconds of rest for 4 minutes. We will start with a warm-up, do several intervals and end with a cool down. Good for endurance! \n\nFitness Classes are open to all students, staff and faculty! There is no need to sign up for the class, just arrive 5 minutes before the start of class and bring some water! You are welcome to bring your own equipment, yoga mat or tennis racket but if you do not have your own equipment, you are welcome to check the equipment out from the Rec Office, Gym 151.",
-    "extendedDescription": "",
-    "facility": false,
-    "date": "2026-12-03",
-    "startTime": "5:00 PM",
-    "endTime": "5:50 PM",
-    "startMin": 1020,
-    "endMin": 1070,
-    "allDay": false,
-    "room": "Aerobics Room",
-    "building": "Recreation Center",
-    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/111125_FITNESSCLASS-AM-7.jpg",
-    "contact": {
-      "name": "Emma Lee",
-      "email": "emlee@soka.edu"
-    },
-    "org": "Recreation",
-    "occurrenceCount": 5,
-    "occurrenceDates": [
-      "2026-12-03",
-      "2026-12-08",
-      "2026-12-10",
-      "2026-12-15",
-      "2026-12-17"
-    ],
-    "lastDate": "2026-12-17"
-  },
-  {
-    "name": "Fitness Classes: Yoga",
-    "type": "Recreation Calendar",
-    "public": false,
-    "description": "Class Description: Embodied Flow This one-hour yoga experience blends Vinyasa flow and Pilates-inspired movement to cultivate strength, balance, and release. Each class begins with a moment of intention-setting, inviting you to ground your energy and arrive fully in the body. By integrating breath, presence, and intentional movement, students are guided to move with awareness and acceptance. Sessions emphasize core strength, stability, and increased range of motion. Students of all levels are welcome.\n\nTruth is found in the breath.\n\nFitness Classes are open to all students, staff and faculty! There is no need to sign up for the class, just arrive 5 minutes before the start of class and bring some water! You are welcome to bring your own equipment, yoga mat or tennis racket but if you do not have your own equipment, you are welcome to check the equipment out from the Rec Office, Gym 151.",
-    "extendedDescription": "",
-    "facility": false,
-    "date": "2026-12-03",
-    "startTime": "6:15 PM",
-    "endTime": "7:15 PM",
-    "startMin": 1095,
-    "endMin": 1155,
-    "allDay": false,
-    "room": "Aerobics Room",
-    "building": "Recreation Center",
-    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/111125_RECCENTER-WP-36.JPG",
-    "contact": {
-      "name": "Emma Lee",
-      "email": "emlee@soka.edu"
-    },
-    "org": "Recreation",
-    "occurrenceCount": 5,
-    "occurrenceDates": [
-      "2026-12-03",
-      "2026-12-08",
-      "2026-12-10",
-      "2026-12-15",
-      "2026-12-17"
-    ],
-    "lastDate": "2026-12-17"
-  },
-  {
-    "name": "French Film Screening",
-    "type": "Academic Events and Reservations (Undergraduate)",
-    "public": true,
-    "description": "French film screening: Marching Band",
-    "extendedDescription": "<p><a class=\"open_in_new_tab\" href=\"https://soka.box.com/s/cyd13g6shx2ugwiyy50mbgh99n9yvdaf\">Flyer</a></p>",
-    "facility": false,
-    "date": "2026-12-03",
-    "startTime": "6:30 PM",
-    "endTime": "8:30 PM",
-    "startMin": 1110,
-    "endMin": 1230,
-    "allDay": false,
-    "room": "PAU 216",
-    "building": "",
-    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/French%20Film%20Screening_%20En%20Fanfare.jpg",
-    "contact": {
-      "name": "Odile Heberle",
-      "email": "oheberle@soka.edu"
-    },
-    "org": "Academic Affairs",
-    "occurrenceCount": 1,
-    "occurrenceDates": [
-      "2026-12-03"
-    ],
-    "lastDate": "2026-12-03"
-  },
-  {
-    "name": "Spirit of the Season! Laguna Beach Unified Vocal Music",
-    "type": "Performing Arts Center",
-    "public": true,
-    "description": "Celebrate the holidays with more than 200 student singers from Laguna Beach Unified, accompanied by a professional instrumental ensemble. Enjoy an uplifting evening of holiday favorites, fresh selections, and community spirit.\n\nMore info: https://www.performingarts.soka.edu/calendar-events/spirit-season-laguna-beach-unified-vocal-music",
-    "extendedDescription": "",
-    "facility": false,
-    "date": "2026-12-03",
-    "startTime": "7:00 PM",
-    "endTime": "10:00 PM",
-    "startMin": 1140,
-    "endMin": 1320,
-    "allDay": false,
-    "room": "Performing Arts Center Concert Hall",
-    "building": "Performing Arts Center",
-    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/LBUSD%20Choir%20show_0.png",
-    "contact": {
-      "name": "Renee Bodie",
-      "email": "rbodie@soka.edu"
-    },
-    "org": "Soka Performing Arts Center",
-    "occurrenceCount": 1,
-    "occurrenceDates": [
-      "2026-12-03"
-    ],
-    "lastDate": "2026-12-03"
-  },
-  {
     "name": "The Evolution of Mass Spectrometry and PFAS Detection",
     "type": "Academic Events and Reservations (Undergraduate)",
     "public": true,
@@ -211,7 +14,7 @@
     "allDay": false,
     "room": "CUR 200",
     "building": "",
-    "imageURL": "",
+    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/Mass%20Spectrometry%20and%20PFAS%20Detection.png",
     "contact": null,
     "org": "Academic Affairs",
     "occurrenceCount": 1,
@@ -494,10 +297,10 @@
     "lastDate": "2026-12-07"
   },
   {
-    "name": "Film Screening: The Bombshell",
+    "name": "Film Screening: Bombshell",
     "type": "Campus Events",
     "public": true,
-    "description": "",
+    "description": "Film screening this Monday, December 7!  We're showing Bombshell from PBS's American Experience from 7 to 8:30pm, in Lion's Den.  The film looks at how the US government controlled the story of the atomic bomb in 1945. It presented the bomb as the weapon that ended the war and censored reports of radiation sickness and civilian suffering. It also follows the reporters who got around the checkpoints and eventually got the story out.  After the film, Shota Maeda '27 and Mateus Cremasco Quesada '27 from Soka Students for Nuclear Disarmament will talk about their time at the TPNW Review Conference at the United Nations in New York this week.  Hosted by SIGS and Soka Students for Nuclear Disarmament. Stop by!",
     "extendedDescription": "",
     "facility": false,
     "date": "2026-12-07",
@@ -508,7 +311,7 @@
     "allDay": false,
     "room": "Lion's Den",
     "building": "Student Center",
-    "imageURL": "",
+    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/Bombshell.png",
     "contact": {
       "name": "Max Lau",
       "email": "m.lau@soka.edu"
@@ -578,6 +381,36 @@
     "lastDate": "2026-12-08"
   },
   {
+    "name": "Fitness Classes: Tabata",
+    "type": "Campus Events",
+    "public": false,
+    "description": "Class Description: Tabata is a style of cardio conditioning with 20 seconds of maximum effort, followed by 10 seconds of rest for 4 minutes. We will start with a warm-up, do several intervals and end with a cool down. Good for endurance! \n\nFitness Classes are open to all students, staff and faculty! There is no need to sign up for the class, just arrive 5 minutes before the start of class and bring some water! You are welcome to bring your own equipment, yoga mat or tennis racket but if you do not have your own equipment, you are welcome to check the equipment out from the Rec Office, Gym 151.",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2026-12-08",
+    "startTime": "5:00 PM",
+    "endTime": "5:50 PM",
+    "startMin": 1020,
+    "endMin": 1070,
+    "allDay": false,
+    "room": "Aerobics Room",
+    "building": "Recreation Center",
+    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/111125_FITNESSCLASS-AM-7.jpg",
+    "contact": {
+      "name": "Emma Lee",
+      "email": "emlee@soka.edu"
+    },
+    "org": "Recreation",
+    "occurrenceCount": 4,
+    "occurrenceDates": [
+      "2026-12-08",
+      "2026-12-10",
+      "2026-12-15",
+      "2026-12-17"
+    ],
+    "lastDate": "2026-12-17"
+  },
+  {
     "name": "Music Ensemble Studio Recital",
     "type": "Academic Events and Reservations (Undergraduate)",
     "public": true,
@@ -601,6 +434,36 @@
       "2026-12-09"
     ],
     "lastDate": "2026-12-09"
+  },
+  {
+    "name": "Fitness Classes: Yoga",
+    "type": "Recreation Calendar",
+    "public": false,
+    "description": "Class Description: Embodied Flow This one-hour yoga experience blends Vinyasa flow and Pilates-inspired movement to cultivate strength, balance, and release. Each class begins with a moment of intention-setting, inviting you to ground your energy and arrive fully in the body. By integrating breath, presence, and intentional movement, students are guided to move with awareness and acceptance. Sessions emphasize core strength, stability, and increased range of motion. Students of all levels are welcome.\n\nTruth is found in the breath.\n\nFitness Classes are open to all students, staff and faculty! There is no need to sign up for the class, just arrive 5 minutes before the start of class and bring some water! You are welcome to bring your own equipment, yoga mat or tennis racket but if you do not have your own equipment, you are welcome to check the equipment out from the Rec Office, Gym 151.",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2026-12-08",
+    "startTime": "6:15 PM",
+    "endTime": "7:15 PM",
+    "startMin": 1095,
+    "endMin": 1155,
+    "allDay": false,
+    "room": "Aerobics Room",
+    "building": "Recreation Center",
+    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/111125_RECCENTER-WP-36.JPG",
+    "contact": {
+      "name": "Emma Lee",
+      "email": "emlee@soka.edu"
+    },
+    "org": "Recreation",
+    "occurrenceCount": 4,
+    "occurrenceDates": [
+      "2026-12-08",
+      "2026-12-10",
+      "2026-12-15",
+      "2026-12-17"
+    ],
+    "lastDate": "2026-12-17"
   },
   {
     "name": "How to AI Without Becoming an Insufferable Tech Bro",
@@ -628,30 +491,6 @@
       "2026-12-09"
     ],
     "lastDate": "2026-12-09"
-  },
-  {
-    "name": "Dress rehearsals for Dec 10 performers",
-    "type": "Academic Events and Reservations (Undergraduate)",
-    "public": true,
-    "description": "Dress rehearsals for Dec 10 performers and ensembles",
-    "extendedDescription": "",
-    "facility": false,
-    "date": "2026-12-10",
-    "startTime": "9:00 AM",
-    "endTime": "9:00 PM",
-    "startMin": 540,
-    "endMin": 1260,
-    "allDay": false,
-    "room": "Performing Arts Center Concert Hall",
-    "building": "Performing Arts Center",
-    "imageURL": "",
-    "contact": null,
-    "org": "Academic Affairs",
-    "occurrenceCount": 1,
-    "occurrenceDates": [
-      "2026-12-10"
-    ],
-    "lastDate": "2026-12-10"
   },
   {
     "name": "Student Advisory Board Feedback Table",
@@ -695,7 +534,7 @@
     "allDay": false,
     "room": "CUR 200",
     "building": "",
-    "imageURL": "",
+    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/Cell%20Biology.png",
     "contact": null,
     "org": "Academic Affairs",
     "occurrenceCount": 1,
@@ -963,7 +802,7 @@
     "allDay": false,
     "room": "Writing Center",
     "building": "Ikeda Library",
-    "imageURL": "",
+    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/Boba%20Write-In.png",
     "contact": {
       "name": "Cheryl Meyer",
       "email": "cmeyer@soka.edu"
@@ -1041,7 +880,7 @@
     "allDay": false,
     "room": "Grand Reading Room (Ikeda 400)",
     "building": "Ikeda Library",
-    "imageURL": "",
+    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/Modes.png",
     "contact": {
       "name": "Howard Wu",
       "email": "hwu@soka.edu"
@@ -1054,11 +893,11 @@
     "lastDate": "2026-12-14"
   },
   {
-    "name": "SUA Jazz Recital",
+    "name": "Holiday Jazz Concert",
     "type": "Academic Events and Reservations (Undergraduate)",
     "public": true,
-    "description": "Jazz recital featuring students of Christine Araoka",
-    "extendedDescription": "",
+    "description": "Join us for an evening of holiday jazz music by SUA students and directed by Christine Araoka as we celebrate the season together. \n\nSponsored by the Creative Arts Program.\nFree admission.",
+    "extendedDescription": "<p>Event <a class=\"open_in_new_tab\" href=\"https://soka.box.com/s/lait4smmvj2aprpz0t41lhada21xx274\">Flyer</a></p>",
     "facility": false,
     "date": "2026-12-14",
     "startTime": "7:00 PM",
@@ -1068,7 +907,7 @@
     "allDay": false,
     "room": "Performing Arts Center Concert Hall",
     "building": "Performing Arts Center",
-    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/CD%20Images%20%281000%20x%20700%20px%29.jpg",
+    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/Holiday%20Jazz%20Concert.jpg",
     "contact": null,
     "org": "Academic Affairs",
     "occurrenceCount": 1,
@@ -1170,7 +1009,7 @@
     "allDay": false,
     "room": "Black Box Theatre",
     "building": "Performing Arts Center",
-    "imageURL": "",
+    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/HUM270.png",
     "contact": {
       "name": "J P Kehlen",
       "email": "jkehlen@soka.edu"
