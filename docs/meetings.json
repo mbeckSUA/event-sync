@@ -83,6 +83,33 @@
     "lastDate": "2026-12-04"
   },
   {
+    "name": "Alumni Board & OAR Meeting",
+    "type": "Internal Meeting",
+    "public": false,
+    "description": "",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2026-12-04",
+    "startTime": "4:30 PM",
+    "endTime": "5:30 PM",
+    "startMin": 990,
+    "endMin": 1050,
+    "allDay": false,
+    "room": "Founders 114",
+    "building": "",
+    "imageURL": "",
+    "contact": {
+      "name": "Mitsuko  Terui",
+      "email": "mterui@soka.edu"
+    },
+    "org": null,
+    "occurrenceCount": 1,
+    "occurrenceDates": [
+      "2026-12-04"
+    ],
+    "lastDate": "2026-12-04"
+  },
+  {
     "name": "French Tutoring",
     "type": "Student Request Form",
     "public": false,
@@ -385,6 +412,33 @@
       "2026-12-17"
     ],
     "lastDate": "2026-12-17"
+  },
+  {
+    "name": "Alumni Board & OAR Meeting",
+    "type": "Internal Meeting",
+    "public": false,
+    "description": "",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2026-12-18",
+    "startTime": "4:00 PM",
+    "endTime": "5:00 PM",
+    "startMin": 960,
+    "endMin": 1020,
+    "allDay": false,
+    "room": "Founders 114",
+    "building": "",
+    "imageURL": "",
+    "contact": {
+      "name": "Mitsuko  Terui",
+      "email": "mterui@soka.edu"
+    },
+    "org": null,
+    "occurrenceCount": 1,
+    "occurrenceDates": [
+      "2026-12-18"
+    ],
+    "lastDate": "2026-12-18"
   },
   {
     "name": "Founders Gallery Closed",
