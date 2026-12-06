@@ -1,59 +1,5 @@
 [
   {
-    "name": "Josho Daiko",
-    "type": "Performing Arts Center",
-    "public": false,
-    "description": "",
-    "extendedDescription": "",
-    "facility": false,
-    "date": "2026-12-05",
-    "startTime": "2:00 PM",
-    "endTime": "4:00 PM",
-    "startMin": 840,
-    "endMin": 960,
-    "allDay": false,
-    "room": "Performing Arts Center Concert Hall",
-    "building": "Performing Arts Center",
-    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/josho.jpg",
-    "contact": {
-      "name": "Gabriella De Paiva Barbosa Marttuci",
-      "email": "g.marttuci@soka.edu"
-    },
-    "org": "Soka Performing Arts Center",
-    "occurrenceCount": 1,
-    "occurrenceDates": [
-      "2026-12-05"
-    ],
-    "lastDate": "2026-12-05"
-  },
-  {
-    "name": "EMBRAZANDO 4.0",
-    "type": "Student Organization Event",
-    "public": false,
-    "description": "Embrasando 4: A Celebration of Brazilian Culture! Get ready for the fourth edition of Embrasando, hosted by BRASA-SUA (Brazilian Student Association)! Embrasando is an opportunity to celebrate and share the richness of Brazilian culture with the Soka community. Through music, food, dancing, and fun activities, we hope to bring a little piece of Brazil to campus while creating a space for cultural exchange, connection, and celebration. Whether you're Brazilian, interested in learning more about Brazil, or simply looking for a fun time with friends, everyone is welcome! Join us on December 5 at the Lion's Den for a celebration of Brazilian culture, community, and traditions. We can't wait to see you there!\ud83d\udc9a\ud83d\udc9b",
-    "extendedDescription": "",
-    "facility": false,
-    "date": "2026-12-05",
-    "startTime": "8:00 PM",
-    "endTime": "11:00 PM",
-    "startMin": 1200,
-    "endMin": 1380,
-    "allDay": false,
-    "room": "Lion's Den",
-    "building": "Student Center",
-    "imageURL": "",
-    "contact": {
-      "name": "Jake Monahan",
-      "email": "jmonahan@soka.edu"
-    },
-    "org": "Student Organizations",
-    "occurrenceCount": 1,
-    "occurrenceDates": [
-      "2026-12-05"
-    ],
-    "lastDate": "2026-12-05"
-  },
-  {
     "name": "George Li, piano",
     "type": "Performing Arts Center",
     "public": true,
