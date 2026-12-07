@@ -1,32 +1,5 @@
 [
   {
-    "name": "George Li, piano",
-    "type": "Performing Arts Center",
-    "public": true,
-    "description": "Acclaimed pianist George Li brings brilliant virtuosity to a program featuring Schumann, Debussy, and Mussorgsky\u2019s Pictures at an Exhibition. \nPROGRAM: SCHUMANN:  Abegg Variations, Op. 1  \nSCHUMANN:  Davidsb\u00fcndlert\u00e4nze (Dances of the League of David)\nDEBUSSY:  Images, Book 1\nMUSSORGSKY:  Pictures at an Exhibition\n\nMore info: https://www.performingarts.soka.edu/calendar-events/george-li-piano",
-    "extendedDescription": "<a href=\"https://www.performingarts.soka.edu/calendar-events/george-li-piano\">More info and tickets</a>",
-    "facility": false,
-    "date": "2026-12-06",
-    "startTime": "3:00 PM",
-    "endTime": "5:00 PM",
-    "startMin": 900,
-    "endMin": 1020,
-    "allDay": false,
-    "room": "Performing Arts Center Concert Hall",
-    "building": "Performing Arts Center",
-    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/Geoge%20Li.png",
-    "contact": {
-      "name": "Renee Bodie",
-      "email": "rbodie@soka.edu"
-    },
-    "org": "Soka Performing Arts Center",
-    "occurrenceCount": 1,
-    "occurrenceDates": [
-      "2026-12-06"
-    ],
-    "lastDate": "2026-12-06"
-  },
-  {
     "name": "Fitness Classes: Strength and Conditioning",
     "type": "Recreation Calendar",
     "public": false,
@@ -711,7 +684,7 @@
     "type": "Academic Events and Reservations (Undergraduate)",
     "public": true,
     "description": "Join us for an evening of holiday jazz music by SUA students and directed by Christine Araoka as we celebrate the season together. \n\nSponsored by the Creative Arts Program.\nFree admission.",
-    "extendedDescription": "<p>Event <a class=\"open_in_new_tab\" href=\"https://soka.box.com/s/lait4smmvj2aprpz0t41lhada21xx274\">Flyer</a></p>",
+    "extendedDescription": "<p><a class=\"open_in_new_tab\" href=\"https://soka.box.com/s/lait4smmvj2aprpz0t41lhada21xx274\">Event Flyer</a></p>",
     "facility": false,
     "date": "2026-12-14",
     "startTime": "7:00 PM",
@@ -2664,6 +2637,33 @@
     "imageURL": "",
     "contact": null,
     "org": null,
+    "occurrenceCount": 1,
+    "occurrenceDates": [
+      "2027-04-09"
+    ],
+    "lastDate": "2027-04-09"
+  },
+  {
+    "name": "Blood Drive: Spring 2027",
+    "type": "Student Organization Event",
+    "public": false,
+    "description": "Blood Drive Spring 27: We are partnering again with Red Cross to have a blood drive that is open to the campus community!\n\nPlease register through https://www.redcrossblood.org/give.html/drive-results?zipSponsor=SOKAMS",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2027-04-09",
+    "startTime": "11:00 AM",
+    "endTime": "5:00 PM",
+    "startMin": 660,
+    "endMin": 1020,
+    "allDay": false,
+    "room": "Gymnasium",
+    "building": "Recreation Center",
+    "imageURL": "",
+    "contact": {
+      "name": "Jake Monahan",
+      "email": "jmonahan@soka.edu"
+    },
+    "org": "Student Organizations",
     "occurrenceCount": 1,
     "occurrenceDates": [
       "2027-04-09"
