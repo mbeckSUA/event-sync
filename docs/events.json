@@ -1,146 +1,5 @@
 [
   {
-    "name": "Fitness Classes: Strength and Conditioning",
-    "type": "Recreation Calendar",
-    "public": false,
-    "description": "Class Description: In this class you will learn foundational movements in the weight room coached by a strength and conditioning professional with a Master\u2019s degree in Exercise Science. Classes will be designed and guided in a safe and effective manner to achieve desired goals, prevent injuries, feel comfortable in the weight room and have fun.\n\nFitness Classes are open to all students, staff and faculty! There is no need to sign up for the class, just arrive 5 minutes before the start of class and bring some water!",
-    "extendedDescription": "",
-    "facility": false,
-    "date": "2026-12-07",
-    "startTime": "5:00 PM",
-    "endTime": "6:00 PM",
-    "startMin": 1020,
-    "endMin": 1080,
-    "allDay": false,
-    "room": "Big Weight Room",
-    "building": "Recreation Center",
-    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/111125_RECCENTER-WP-14.JPG",
-    "contact": {
-      "name": "Emma Lee",
-      "email": "emlee@soka.edu"
-    },
-    "org": "Recreation",
-    "occurrenceCount": 4,
-    "occurrenceDates": [
-      "2026-12-07",
-      "2026-12-09",
-      "2026-12-14",
-      "2026-12-16"
-    ],
-    "lastDate": "2026-12-16"
-  },
-  {
-    "name": "Office Inter-Program Holiday Party",
-    "type": "Campus Events",
-    "public": true,
-    "description": "",
-    "extendedDescription": "",
-    "facility": false,
-    "date": "2026-12-07",
-    "startTime": "5:30 PM",
-    "endTime": "7:00 PM",
-    "startMin": 1050,
-    "endMin": 1140,
-    "allDay": false,
-    "room": "Student Affairs Lobby",
-    "building": "Ikeda Library",
-    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/holiday%20party%20%281%29.png",
-    "contact": {
-      "name": "Sia Tholath",
-      "email": "s.tholath@soka.edu"
-    },
-    "org": "Student Affairs",
-    "occurrenceCount": 1,
-    "occurrenceDates": [
-      "2026-12-07"
-    ],
-    "lastDate": "2026-12-07"
-  },
-  {
-    "name": "Boundary Unbounded: A Recital of New Computer Music by Student Composers",
-    "type": "Academic Events and Reservations (Undergraduate)",
-    "public": true,
-    "description": "The Creative Arts Program is pleased to present Boundary Unbounded. Join us for an inspiring evening showcasing innovative works by student composers who are pushing the boundaries of sound and technology. \n\nStudents in Prof. Golden's course (Creative Arts 110),  coming from around the world and a wide range of prior experience in music, have created original works in diverse genres and styles for your enjoyment and inspiration, using computers in the Digital Arts Lab and Music Studio. Featuring works by: Marie Bocanegra, Francis Chen,  Zeke Duane Rullen, Sofiia Skvaruk, and Jonathan Zay.\n\nCome have a listen!\n\nOpen to the SUA Community",
-    "extendedDescription": "<p>Event  <a class=\"open_in_new_tab\" href=\"https://soka.box.com/s/ywk8ixolu2tyzhgbtvad9gwq35bvmcdp\">Flyer</a></p>",
-    "facility": false,
-    "date": "2026-12-07",
-    "startTime": "7:00 PM",
-    "endTime": "8:00 PM",
-    "startMin": 1140,
-    "endMin": 1200,
-    "allDay": false,
-    "room": "Black Box Theatre",
-    "building": "Performing Arts Center",
-    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/Boundary%20Unbounded%202026.jpg",
-    "contact": {
-      "name": "Michael Golden",
-      "email": "golden@soka.edu"
-    },
-    "org": "Academic Affairs",
-    "occurrenceCount": 1,
-    "occurrenceDates": [
-      "2026-12-07"
-    ],
-    "lastDate": "2026-12-07"
-  },
-  {
-    "name": "Film Screening: Bombshell",
-    "type": "Campus Events",
-    "public": true,
-    "description": "Film screening this Monday, December 7!  We're showing Bombshell from PBS's American Experience from 7 to 8:30pm, in Lion's Den.  The film looks at how the US government controlled the story of the atomic bomb in 1945. It presented the bomb as the weapon that ended the war and censored reports of radiation sickness and civilian suffering. It also follows the reporters who got around the checkpoints and eventually got the story out.  After the film, Shota Maeda '27 and Mateus Cremasco Quesada '27 from Soka Students for Nuclear Disarmament will talk about their time at the TPNW Review Conference at the United Nations in New York this week.  Hosted by SIGS and Soka Students for Nuclear Disarmament. Stop by!",
-    "extendedDescription": "",
-    "facility": false,
-    "date": "2026-12-07",
-    "startTime": "7:00 PM",
-    "endTime": "8:30 PM",
-    "startMin": 1140,
-    "endMin": 1230,
-    "allDay": false,
-    "room": "Lion's Den",
-    "building": "Student Center",
-    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/Bombshell.png",
-    "contact": {
-      "name": "Max Lau",
-      "email": "m.lau@soka.edu"
-    },
-    "org": "Soka Institute for Global Solutions",
-    "occurrenceCount": 1,
-    "occurrenceDates": [
-      "2026-12-07"
-    ],
-    "lastDate": "2026-12-07"
-  },
-  {
-    "name": "Fitness Classes: Tennis",
-    "type": "Recreation Calendar",
-    "public": false,
-    "description": "Class Description: This class is well suited for beginners and intermediate players who want to improve their tennis game overall. We usually work on fundamentals with feeding and hitting drills. We also try to emphasize learning in a fun supportive environment and incorporate match play whenever the students are able to rally and serve. If you need a tennis racquet stop by the Equipment Room, Gym 151 to rent one for the night. \n\nFitness Classes are open to all students, staff and faculty! There is no need to sign up for the class, just arrive 5 minutes before the start of class and bring some water!\n\nIf you have any other questions about Fitness Classes, feel free to email RecreationCenter@soka.edu",
-    "extendedDescription": "",
-    "facility": false,
-    "date": "2026-12-07",
-    "startTime": "7:00 PM",
-    "endTime": "8:00 PM",
-    "startMin": 1140,
-    "endMin": 1200,
-    "allDay": false,
-    "room": "Tennis Courts",
-    "building": "Recreation Center",
-    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/tennis%20class.jpg",
-    "contact": {
-      "name": "Emma Lee",
-      "email": "emlee@soka.edu"
-    },
-    "org": "Recreation",
-    "occurrenceCount": 4,
-    "occurrenceDates": [
-      "2026-12-07",
-      "2026-12-09",
-      "2026-12-14",
-      "2026-12-16"
-    ],
-    "lastDate": "2026-12-16"
-  },
-  {
     "name": "B2B Presents: Soka Solutions!",
     "type": "Campus Events",
     "public": false,
@@ -278,6 +137,64 @@
       "2026-12-09"
     ],
     "lastDate": "2026-12-09"
+  },
+  {
+    "name": "Fitness Classes: Strength and Conditioning",
+    "type": "Recreation Calendar",
+    "public": false,
+    "description": "Class Description: In this class you will learn foundational movements in the weight room coached by a strength and conditioning professional with a Master\u2019s degree in Exercise Science. Classes will be designed and guided in a safe and effective manner to achieve desired goals, prevent injuries, feel comfortable in the weight room and have fun.\n\nFitness Classes are open to all students, staff and faculty! There is no need to sign up for the class, just arrive 5 minutes before the start of class and bring some water!",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2026-12-09",
+    "startTime": "5:00 PM",
+    "endTime": "6:00 PM",
+    "startMin": 1020,
+    "endMin": 1080,
+    "allDay": false,
+    "room": "Big Weight Room",
+    "building": "Recreation Center",
+    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/111125_RECCENTER-WP-14.JPG",
+    "contact": {
+      "name": "Emma Lee",
+      "email": "emlee@soka.edu"
+    },
+    "org": "Recreation",
+    "occurrenceCount": 3,
+    "occurrenceDates": [
+      "2026-12-09",
+      "2026-12-14",
+      "2026-12-16"
+    ],
+    "lastDate": "2026-12-16"
+  },
+  {
+    "name": "Fitness Classes: Tennis",
+    "type": "Recreation Calendar",
+    "public": false,
+    "description": "Class Description: This class is well suited for beginners and intermediate players who want to improve their tennis game overall. We usually work on fundamentals with feeding and hitting drills. We also try to emphasize learning in a fun supportive environment and incorporate match play whenever the students are able to rally and serve. If you need a tennis racquet stop by the Equipment Room, Gym 151 to rent one for the night. \n\nFitness Classes are open to all students, staff and faculty! There is no need to sign up for the class, just arrive 5 minutes before the start of class and bring some water!\n\nIf you have any other questions about Fitness Classes, feel free to email RecreationCenter@soka.edu",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2026-12-09",
+    "startTime": "6:30 PM",
+    "endTime": "7:30 PM",
+    "startMin": 1110,
+    "endMin": 1170,
+    "allDay": false,
+    "room": "Tennis Courts",
+    "building": "Recreation Center",
+    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/tennis%20class.jpg",
+    "contact": {
+      "name": "Emma Lee",
+      "email": "emlee@soka.edu"
+    },
+    "org": "Recreation",
+    "occurrenceCount": 3,
+    "occurrenceDates": [
+      "2026-12-09",
+      "2026-12-14",
+      "2026-12-16"
+    ],
+    "lastDate": "2026-12-16"
   },
   {
     "name": "Student Advisory Board Feedback Table",
@@ -2644,33 +2561,6 @@
     "lastDate": "2027-04-09"
   },
   {
-    "name": "Blood Drive: Spring 2027",
-    "type": "Student Organization Event",
-    "public": false,
-    "description": "Blood Drive Spring 27: We are partnering again with Red Cross to have a blood drive that is open to the campus community!\n\nPlease register through https://www.redcrossblood.org/give.html/drive-results?zipSponsor=SOKAMS",
-    "extendedDescription": "",
-    "facility": false,
-    "date": "2027-04-09",
-    "startTime": "11:00 AM",
-    "endTime": "5:00 PM",
-    "startMin": 660,
-    "endMin": 1020,
-    "allDay": false,
-    "room": "Gymnasium",
-    "building": "Recreation Center",
-    "imageURL": "",
-    "contact": {
-      "name": "Jake Monahan",
-      "email": "jmonahan@soka.edu"
-    },
-    "org": "Student Organizations",
-    "occurrenceCount": 1,
-    "occurrenceDates": [
-      "2027-04-09"
-    ],
-    "lastDate": "2027-04-09"
-  },
-  {
     "name": "Soka Institute for Global Solutions at SUA and Institute for Advanced Study at Beijing Normal-Hong Kong Baptist University",
     "type": "Campus Events",
     "public": false,
@@ -2774,6 +2664,33 @@
       "2027-04-11"
     ],
     "lastDate": "2027-04-11"
+  },
+  {
+    "name": "Blood Drive: Spring 2027",
+    "type": "Student Organization Event",
+    "public": false,
+    "description": "Blood Drive Spring 27: We are partnering again with Red Cross to have a blood drive that is open to the campus community!\n\nPlease register through https://www.redcrossblood.org/give.html/drive-results?zipSponsor=SOKAMS",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2027-04-16",
+    "startTime": "11:00 AM",
+    "endTime": "5:00 PM",
+    "startMin": 660,
+    "endMin": 1020,
+    "allDay": false,
+    "room": "Gymnasium",
+    "building": "Recreation Center",
+    "imageURL": "",
+    "contact": {
+      "name": "Jake Monahan",
+      "email": "jmonahan@soka.edu"
+    },
+    "org": "Student Organizations",
+    "occurrenceCount": 1,
+    "occurrenceDates": [
+      "2027-04-16"
+    ],
+    "lastDate": "2027-04-16"
   },
   {
     "name": "Pacific Symphony plays Dvorak &amp; Rachmaninoff with Moon Doh, cond.;\nAngel Wang, piano",

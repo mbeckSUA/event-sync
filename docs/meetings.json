@@ -1,114 +1,5 @@
 [
   {
-    "name": "Investment Office Meeting",
-    "type": "Internal Meeting",
-    "public": false,
-    "description": "",
-    "extendedDescription": "",
-    "facility": false,
-    "date": "2026-12-07",
-    "startTime": "10:00 AM",
-    "endTime": "10:30 AM",
-    "startMin": 600,
-    "endMin": 630,
-    "allDay": false,
-    "room": "Founders 114",
-    "building": "",
-    "imageURL": "",
-    "contact": {
-      "name": "Eddie  Ng",
-      "email": "e.ng@soka.edu"
-    },
-    "org": null,
-    "occurrenceCount": 1,
-    "occurrenceDates": [
-      "2026-12-07"
-    ],
-    "lastDate": "2026-12-07"
-  },
-  {
-    "name": "Student Affairs Social Media Co Meeting",
-    "type": "Internal Meeting",
-    "public": false,
-    "description": "",
-    "extendedDescription": "",
-    "facility": false,
-    "date": "2026-12-07",
-    "startTime": "2:00 PM",
-    "endTime": "3:00 PM",
-    "startMin": 840,
-    "endMin": 900,
-    "allDay": false,
-    "room": "Student Affairs Large Conference Room (Ikeda 314)",
-    "building": "Ikeda Library",
-    "imageURL": "",
-    "contact": {
-      "name": "Melody  Murakami",
-      "email": "mmurakami@soka.edu"
-    },
-    "org": null,
-    "occurrenceCount": 2,
-    "occurrenceDates": [
-      "2026-12-07",
-      "2026-12-14"
-    ],
-    "lastDate": "2026-12-14"
-  },
-  {
-    "name": "French Tutoring",
-    "type": "Student Request Form",
-    "public": false,
-    "description": "",
-    "extendedDescription": "",
-    "facility": false,
-    "date": "2026-12-07",
-    "startTime": "6:30 PM",
-    "endTime": "9:30 PM",
-    "startMin": 1110,
-    "endMin": 1290,
-    "allDay": false,
-    "room": "Study Room 300 D",
-    "building": "Ikeda Library",
-    "imageURL": "",
-    "contact": null,
-    "org": null,
-    "occurrenceCount": 4,
-    "occurrenceDates": [
-      "2026-12-07",
-      "2026-12-08",
-      "2026-12-09",
-      "2026-12-10"
-    ],
-    "lastDate": "2026-12-10"
-  },
-  {
-    "name": "Japanese Tutoring Session",
-    "type": "Student Request Form",
-    "public": false,
-    "description": "We would like to use Study Room J as a Japanese tutoring session. Students who take Japanese can come to the room and practice Japanese.",
-    "extendedDescription": "",
-    "facility": false,
-    "date": "2026-12-07",
-    "startTime": "7:00 PM",
-    "endTime": "10:00 PM",
-    "startMin": 1140,
-    "endMin": 1320,
-    "allDay": false,
-    "room": "Study Room 300 J",
-    "building": "Ikeda Library",
-    "imageURL": "",
-    "contact": null,
-    "org": null,
-    "occurrenceCount": 4,
-    "occurrenceDates": [
-      "2026-12-07",
-      "2026-12-08",
-      "2026-12-09",
-      "2026-12-10"
-    ],
-    "lastDate": "2026-12-10"
-  },
-  {
     "name": "Shuttle Services Meeting",
     "type": "Internal Meeting",
     "public": false,
@@ -192,6 +83,58 @@
     "lastDate": "2026-12-08"
   },
   {
+    "name": "French Tutoring",
+    "type": "Student Request Form",
+    "public": false,
+    "description": "",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2026-12-08",
+    "startTime": "6:30 PM",
+    "endTime": "9:30 PM",
+    "startMin": 1110,
+    "endMin": 1290,
+    "allDay": false,
+    "room": "Study Room 300 D",
+    "building": "Ikeda Library",
+    "imageURL": "",
+    "contact": null,
+    "org": null,
+    "occurrenceCount": 3,
+    "occurrenceDates": [
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10"
+    ],
+    "lastDate": "2026-12-10"
+  },
+  {
+    "name": "Japanese Tutoring Session",
+    "type": "Student Request Form",
+    "public": false,
+    "description": "We would like to use Study Room J as a Japanese tutoring session. Students who take Japanese can come to the room and practice Japanese.",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2026-12-08",
+    "startTime": "7:00 PM",
+    "endTime": "10:00 PM",
+    "startMin": 1140,
+    "endMin": 1320,
+    "allDay": false,
+    "room": "Study Room 300 J",
+    "building": "Ikeda Library",
+    "imageURL": "",
+    "contact": null,
+    "org": null,
+    "occurrenceCount": 3,
+    "occurrenceDates": [
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10"
+    ],
+    "lastDate": "2026-12-10"
+  },
+  {
     "name": "Women's Soccer End of Season Dinner",
     "type": "Internal Meeting",
     "public": false,
@@ -265,6 +208,33 @@
     "contact": {
       "name": "Eddie  Ng",
       "email": "e.ng@soka.edu"
+    },
+    "org": null,
+    "occurrenceCount": 1,
+    "occurrenceDates": [
+      "2026-12-14"
+    ],
+    "lastDate": "2026-12-14"
+  },
+  {
+    "name": "Student Affairs Social Media Co Meeting",
+    "type": "Internal Meeting",
+    "public": false,
+    "description": "",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2026-12-14",
+    "startTime": "2:00 PM",
+    "endTime": "3:00 PM",
+    "startMin": 840,
+    "endMin": 900,
+    "allDay": false,
+    "room": "Student Affairs Large Conference Room (Ikeda 314)",
+    "building": "Ikeda Library",
+    "imageURL": "",
+    "contact": {
+      "name": "Melody  Murakami",
+      "email": "mmurakami@soka.edu"
     },
     "org": null,
     "occurrenceCount": 1,
