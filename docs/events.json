@@ -1051,6 +1051,33 @@
     "lastDate": "2027-01-20"
   },
   {
+    "name": "Nexus Mentoring Luncheon",
+    "type": "Campus Events",
+    "public": false,
+    "description": "",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2027-01-21",
+    "startTime": "11:00 AM",
+    "endTime": "2:00 PM",
+    "startMin": 660,
+    "endMin": 840,
+    "allDay": false,
+    "room": "Affinity Hub (Ikeda 301)",
+    "building": "Ikeda Library",
+    "imageURL": "",
+    "contact": {
+      "name": "Jake Monahan",
+      "email": "jmonahan@soka.edu"
+    },
+    "org": "Student Affairs",
+    "occurrenceCount": 1,
+    "occurrenceDates": [
+      "2027-01-21"
+    ],
+    "lastDate": "2027-01-21"
+  },
+  {
     "name": "Last day to drop with record enrollment \u201cW\u201d",
     "type": "Academic Calendar",
     "public": true,
@@ -2855,6 +2882,33 @@
     "lastDate": "2027-04-24"
   },
   {
+    "name": "Homecoming",
+    "type": "Campus Events",
+    "public": false,
+    "description": "Join us for a day of connection, celebration, and community as we welcome students, faculty, staff, alumni, and families to campus. Come together to celebrate our university community and create lasting memories!\n\nMore event details coming soon.",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2027-05-01",
+    "startTime": null,
+    "endTime": null,
+    "startMin": null,
+    "endMin": null,
+    "allDay": true,
+    "room": "Campus Green",
+    "building": "",
+    "imageURL": "",
+    "contact": {
+      "name": "Julia  Moore",
+      "email": "jmoore@soka.edu"
+    },
+    "org": "Human Resources  & Community Engagement",
+    "occurrenceCount": 1,
+    "occurrenceDates": [
+      "2027-05-01"
+    ],
+    "lastDate": "2027-05-01"
+  },
+  {
     "name": "2027-2028 Health Professions Application Workshop Series: Part 3",
     "type": "Academic Events and Reservations (Undergraduate)",
     "public": true,
@@ -3430,6 +3484,33 @@
       "2027-09-09"
     ],
     "lastDate": "2027-09-09"
+  },
+  {
+    "name": "Welcome Back Community",
+    "type": "Campus Events",
+    "public": false,
+    "description": "Join us as we kick off a new academic year and bring our SUA community together! All students, faculty, and staff are invited to enjoy an afternoon of food, fun, and connection as we welcome everyone back to campus.",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2027-09-10",
+    "startTime": "4:00 PM",
+    "endTime": "7:00 PM",
+    "startMin": 960,
+    "endMin": 1140,
+    "allDay": false,
+    "room": "Campus Green",
+    "building": "",
+    "imageURL": "",
+    "contact": {
+      "name": "Julia  Moore",
+      "email": "jmoore@soka.edu"
+    },
+    "org": "Human Resources  & Community Engagement",
+    "occurrenceCount": 1,
+    "occurrenceDates": [
+      "2027-09-10"
+    ],
+    "lastDate": "2027-09-10"
   },
   {
     "name": "Last day to Add; Last day to drop without record enrollment \u201cW\u201d",
