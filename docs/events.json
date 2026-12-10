@@ -1,5 +1,37 @@
 [
   {
+    "name": "Finals Survival Kit Raffle",
+    "type": "Academic Events and Reservations (Undergraduate)",
+    "public": true,
+    "description": "Make finals week a bit more bearable with a goodie bag from the Library filled with yummy treats, school supplies, stickers, and a fidget toy (from the Counseling Department)",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2026-12-09",
+    "startTime": null,
+    "endTime": null,
+    "startMin": null,
+    "endMin": null,
+    "allDay": true,
+    "room": "Ikeda Library Main Floor",
+    "building": "Ikeda Library",
+    "imageURL": "",
+    "contact": {
+      "name": "Jennifer  Tirrell",
+      "email": "jtirrell@soka.edu"
+    },
+    "org": "Library",
+    "occurrenceCount": 6,
+    "occurrenceDates": [
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-14"
+    ],
+    "lastDate": "2026-12-14"
+  },
+  {
     "name": "How to AI Without Becoming an Insufferable Tech Bro",
     "type": "Campus Events",
     "public": false,
