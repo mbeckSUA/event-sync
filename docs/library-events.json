@@ -1,1 +1,74 @@
-[]
+[
+  {
+    "name": "Finals Survival Kit Raffle",
+    "type": "Academic Events and Reservations (Undergraduate)",
+    "public": true,
+    "description": "Make finals week a bit more bearable with a goodie bag from the Library filled with yummy treats, school supplies, stickers, and a fidget toy (from the Counseling Department)",
+    "extendedDescription": "",
+    "date": "2026-12-10",
+    "startTime": null,
+    "endTime": null,
+    "startMin": null,
+    "endMin": null,
+    "allDay": true,
+    "room": "Ikeda Library Main Floor",
+    "building": "Ikeda Library",
+    "imageURL": "",
+    "contact": {
+      "name": "Jennifer  Tirrell",
+      "email": "jtirrell@soka.edu"
+    },
+    "org": "Library",
+    "occurrenceCount": 5,
+    "occurrences": [
+      {
+        "date": "2026-12-10",
+        "startTime": null,
+        "endTime": null,
+        "startMin": null,
+        "endMin": null,
+        "allDay": true
+      },
+      {
+        "date": "2026-12-11",
+        "startTime": null,
+        "endTime": null,
+        "startMin": null,
+        "endMin": null,
+        "allDay": true
+      },
+      {
+        "date": "2026-12-12",
+        "startTime": null,
+        "endTime": null,
+        "startMin": null,
+        "endMin": null,
+        "allDay": true
+      },
+      {
+        "date": "2026-12-13",
+        "startTime": null,
+        "endTime": null,
+        "startMin": null,
+        "endMin": null,
+        "allDay": true
+      },
+      {
+        "date": "2026-12-14",
+        "startTime": null,
+        "endTime": null,
+        "startMin": null,
+        "endMin": null,
+        "allDay": true
+      }
+    ],
+    "occurrenceDates": [
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-14"
+    ],
+    "lastDate": "2026-12-14"
+  }
+]
