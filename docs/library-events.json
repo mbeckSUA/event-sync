@@ -5,7 +5,7 @@
     "public": true,
     "description": "Make finals week a bit more bearable with a goodie bag from the Library filled with yummy treats, school supplies, stickers, and a fidget toy (from the Counseling Department)",
     "extendedDescription": "",
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "startTime": null,
     "endTime": null,
     "startMin": null,
@@ -19,16 +19,8 @@
       "email": "jtirrell@soka.edu"
     },
     "org": "Library",
-    "occurrenceCount": 5,
+    "occurrenceCount": 4,
     "occurrences": [
-      {
-        "date": "2026-12-10",
-        "startTime": null,
-        "endTime": null,
-        "startMin": null,
-        "endMin": null,
-        "allDay": true
-      },
       {
         "date": "2026-12-11",
         "startTime": null,
@@ -63,7 +55,6 @@
       }
     ],
     "occurrenceDates": [
-      "2026-12-10",
       "2026-12-11",
       "2026-12-12",
       "2026-12-13",
