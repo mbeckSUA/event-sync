@@ -6,7 +6,7 @@
     "description": "Make finals week a bit more bearable with a goodie bag from the Library filled with yummy treats, school supplies, stickers, and a fidget toy (from the Counseling Department)",
     "extendedDescription": "",
     "facility": false,
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "startTime": null,
     "endTime": null,
     "startMin": null,
@@ -20,177 +20,13 @@
       "email": "jtirrell@soka.edu"
     },
     "org": "Library",
-    "occurrenceCount": 4,
+    "occurrenceCount": 3,
     "occurrenceDates": [
-      "2026-12-11",
       "2026-12-12",
       "2026-12-13",
       "2026-12-14"
     ],
     "lastDate": "2026-12-14"
-  },
-  {
-    "name": "Community Relations Tour (Middle School students)",
-    "type": "Campus Events",
-    "public": true,
-    "description": "Sponsored by SUA Community Relations: A student-led one-hour walking tour through the heart of campus \u2014 Founders Hall, the Soka Performing Arts Center, Ikeda Library, the lily ponds and campus green, the Student Center, and more. (Private tour)",
-    "extendedDescription": "<p>This is a private tour, but you're welcome to schedule your own personalized tour <a class=\"fui-Link ___1q1shib f2hkw1w f3rmtva f1ewtqcl fyind8e f1k6fduh f1w7gpdv fk6fouc fjoy568 figsok6 f1s184ao f1mk8lai fnbmjn9 f1o700av f13mvf36 f1cmlufx f9n3di6 f1ids18y f1tx3yz7 f1deo86v f1eh06m1 f1iescvh fhgqx19 f1olyrje f1p93eir f1nev41a f1h8hb77 f1lqvz6u f10aw75t fsle3fq f17ae5zn\" href=\"https://www.soka.edu/about/visit-soka/campus-tours\">here.</a></p>",
-    "facility": false,
-    "date": "2026-12-11",
-    "startTime": "10:00 AM",
-    "endTime": "11:30 AM",
-    "startMin": 600,
-    "endMin": 690,
-    "allDay": false,
-    "room": "Founders Hall Welcome Center",
-    "building": "Founders Hall",
-    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/Community%20Tours%20%281%29.png",
-    "contact": {
-      "name": "Maya Cardenas-Dance",
-      "email": "mcardenasdance@soka.edu"
-    },
-    "org": "Marketing / Community Relations",
-    "occurrenceCount": 1,
-    "occurrenceDates": [
-      "2026-12-11"
-    ],
-    "lastDate": "2026-12-11"
-  },
-  {
-    "name": "ELP Wellness Day",
-    "type": "Campus Events",
-    "public": false,
-    "description": "Collab with Fridays on the Green and Counseling Services",
-    "extendedDescription": "",
-    "facility": false,
-    "date": "2026-12-11",
-    "startTime": "11:30 AM",
-    "endTime": "1:30 PM",
-    "startMin": 690,
-    "endMin": 810,
-    "allDay": false,
-    "room": "SC 401",
-    "building": "Student Center",
-    "imageURL": "",
-    "contact": {
-      "name": "Sia Tholath",
-      "email": "s.tholath@soka.edu"
-    },
-    "org": "Student Affairs",
-    "occurrenceCount": 1,
-    "occurrenceDates": [
-      "2026-12-11"
-    ],
-    "lastDate": "2026-12-11"
-  },
-  {
-    "name": "ELP : Pause, Reflect, Recharge.",
-    "type": "Campus Events",
-    "public": false,
-    "description": "Collab with FOG and Counseling Services\nA mindfulness workshop designed to help students slow down, reflect, and recharge during the stress of finals. The session will offer a space to practice mindfulness and reconnect before the end of the semester.",
-    "extendedDescription": "",
-    "facility": false,
-    "date": "2026-12-11",
-    "startTime": "11:30 AM",
-    "endTime": "1:30 PM",
-    "startMin": 690,
-    "endMin": 810,
-    "allDay": false,
-    "room": "Lion's Den",
-    "building": "Student Center",
-    "imageURL": "",
-    "contact": {
-      "name": "Sia Tholath",
-      "email": "s.tholath@soka.edu"
-    },
-    "org": "Student Affairs",
-    "occurrenceCount": 1,
-    "occurrenceDates": [
-      "2026-12-11"
-    ],
-    "lastDate": "2026-12-11"
-  },
-  {
-    "name": "Leadership Cohort Program",
-    "type": "Campus Events",
-    "public": false,
-    "description": "This cohort program is designed to support students as they apply leadership concepts in real-leaderhip settings while continuing to expand their leadership knowledge and skills. Through a discussion-based cohort program, students can reflect on their leadership practices, learn from one another, and receive guidance as they navigate challenges as leaders.",
-    "extendedDescription": "",
-    "facility": false,
-    "date": "2026-12-11",
-    "startTime": "3:00 PM",
-    "endTime": "4:30 PM",
-    "startMin": 900,
-    "endMin": 990,
-    "allDay": false,
-    "room": "Affinity Hub (Ikeda 301)",
-    "building": "Ikeda Library",
-    "imageURL": "",
-    "contact": {
-      "name": "Sia Tholath",
-      "email": "s.tholath@soka.edu"
-    },
-    "org": "Student Affairs",
-    "occurrenceCount": 5,
-    "occurrenceDates": [
-      "2026-12-11",
-      "2027-01-15",
-      "2027-02-12",
-      "2027-03-05",
-      "2027-04-23"
-    ],
-    "lastDate": "2027-04-23"
-  },
-  {
-    "name": "'27 + '28 Mixer: Gingerbread House Making",
-    "type": "Student Organization Event",
-    "public": false,
-    "description": "Calling all Class of 2027 and Class of 2028 students! Please join us for a night of hot cocoa, inter-class gingerbread house building contest, and raffle prizes to bond and wind down before finals!",
-    "extendedDescription": "",
-    "facility": false,
-    "date": "2026-12-11",
-    "startTime": "7:00 PM",
-    "endTime": "9:00 PM",
-    "startMin": 1140,
-    "endMin": 1260,
-    "allDay": false,
-    "room": "Lion's Den",
-    "building": "Student Center",
-    "imageURL": "",
-    "contact": {
-      "name": "Jake Monahan",
-      "email": "jmonahan@soka.edu"
-    },
-    "org": "Student Organizations",
-    "occurrenceCount": 1,
-    "occurrenceDates": [
-      "2026-12-11"
-    ],
-    "lastDate": "2026-12-11"
-  },
-  {
-    "name": "Soka University Student Recital",
-    "type": "Academic Events and Reservations (Undergraduate)",
-    "public": true,
-    "description": "Join us for an inspiring evening of student musicianship, featuring the SUA Concert Band, Soka Singers, student composers and songwriters, and student soloists and ensembles.",
-    "extendedDescription": "<p>Event <a class=\"open_in_new_tab\" href=\"https://soka.box.com/s/it722raar4ai2twg3t9ua70mjy290sqp\">Flyer</a></p>",
-    "facility": false,
-    "date": "2026-12-11",
-    "startTime": "7:00 PM",
-    "endTime": "9:00 PM",
-    "startMin": 1140,
-    "endMin": 1260,
-    "allDay": false,
-    "room": "Performing Arts Center Concert Hall",
-    "building": "Performing Arts Center",
-    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/Screenshot%202026-12-01%20at%205.12.48%E2%80%AFPM.png",
-    "contact": null,
-    "org": "Academic Affairs",
-    "occurrenceCount": 1,
-    "occurrenceDates": [
-      "2026-12-11"
-    ],
-    "lastDate": "2026-12-11"
   },
   {
     "name": "Class of 2030: Cozy Winter Night event",
@@ -799,6 +635,36 @@
       "2027-01-14"
     ],
     "lastDate": "2027-01-14"
+  },
+  {
+    "name": "Leadership Cohort Program",
+    "type": "Campus Events",
+    "public": false,
+    "description": "This cohort program is designed to support students as they apply leadership concepts in real-leaderhip settings while continuing to expand their leadership knowledge and skills. Through a discussion-based cohort program, students can reflect on their leadership practices, learn from one another, and receive guidance as they navigate challenges as leaders.",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2027-01-15",
+    "startTime": "3:00 PM",
+    "endTime": "4:30 PM",
+    "startMin": 900,
+    "endMin": 990,
+    "allDay": false,
+    "room": "Affinity Hub (Ikeda 301)",
+    "building": "Ikeda Library",
+    "imageURL": "",
+    "contact": {
+      "name": "Sia Tholath",
+      "email": "s.tholath@soka.edu"
+    },
+    "org": "Student Affairs",
+    "occurrenceCount": 4,
+    "occurrenceDates": [
+      "2027-01-15",
+      "2027-02-12",
+      "2027-03-05",
+      "2027-04-23"
+    ],
+    "lastDate": "2027-04-23"
   },
   {
     "name": "University of Pacific Masters in Biology Graduate Program Recruitment",
