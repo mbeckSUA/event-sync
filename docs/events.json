@@ -6,7 +6,7 @@
     "description": "Make finals week a bit more bearable with a goodie bag from the Library filled with yummy treats, school supplies, stickers, and a fidget toy (from the Counseling Department)",
     "extendedDescription": "",
     "facility": false,
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "startTime": null,
     "endTime": null,
     "startMin": null,
@@ -20,40 +20,12 @@
       "email": "jtirrell@soka.edu"
     },
     "org": "Library",
-    "occurrenceCount": 3,
+    "occurrenceCount": 2,
     "occurrenceDates": [
-      "2026-12-12",
       "2026-12-13",
       "2026-12-14"
     ],
     "lastDate": "2026-12-14"
-  },
-  {
-    "name": "Class of 2030: Cozy Winter Night event",
-    "type": "Student Organization Event",
-    "public": false,
-    "description": "Let's relieve stress together and replenish energy before the last week of our very first semester with classmates! You'll get to decorate your original holiday stocking and put snacks in it, as well as enjoy some mini-games: a music intro quiz and musical chairs!\n\nFor class on 2030 ONLY!",
-    "extendedDescription": "",
-    "facility": false,
-    "date": "2026-12-12",
-    "startTime": "7:00 PM",
-    "endTime": "8:30 PM",
-    "startMin": 1140,
-    "endMin": 1230,
-    "allDay": false,
-    "room": "Lion's Den",
-    "building": "Student Center",
-    "imageURL": "",
-    "contact": {
-      "name": "Jake Monahan",
-      "email": "jmonahan@soka.edu"
-    },
-    "org": "Student Organizations",
-    "occurrenceCount": 1,
-    "occurrenceDates": [
-      "2026-12-12"
-    ],
-    "lastDate": "2026-12-12"
   },
   {
     "name": "Boba Write-In",
@@ -3399,5 +3371,29 @@
       "2027-11-25"
     ],
     "lastDate": "2027-11-25"
+  },
+  {
+    "name": "Last day of instruction",
+    "type": "Academic Calendar",
+    "public": true,
+    "description": "",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2027-12-13",
+    "startTime": null,
+    "endTime": null,
+    "startMin": null,
+    "endMin": null,
+    "allDay": true,
+    "room": null,
+    "building": null,
+    "imageURL": "",
+    "contact": null,
+    "org": null,
+    "occurrenceCount": 1,
+    "occurrenceDates": [
+      "2027-12-13"
+    ],
+    "lastDate": "2027-12-13"
   }
 ]

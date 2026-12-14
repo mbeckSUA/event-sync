@@ -1,32 +1,5 @@
 [
   {
-    "name": "Diana's Meeting",
-    "type": "Internal Meeting",
-    "public": false,
-    "description": "",
-    "extendedDescription": "",
-    "facility": false,
-    "date": "2026-12-12",
-    "startTime": "10:00 AM",
-    "endTime": "12:00 PM",
-    "startMin": 600,
-    "endMin": 720,
-    "allDay": false,
-    "room": "Student Affairs Small Conference Room (Ikeda 322)",
-    "building": "Ikeda Library",
-    "imageURL": "",
-    "contact": {
-      "name": "Jake Monahan",
-      "email": "jmonahan@soka.edu"
-    },
-    "org": null,
-    "occurrenceCount": 1,
-    "occurrenceDates": [
-      "2026-12-12"
-    ],
-    "lastDate": "2026-12-12"
-  },
-  {
     "name": "Investment Office Meeting",
     "type": "Internal Meeting",
     "public": false,
