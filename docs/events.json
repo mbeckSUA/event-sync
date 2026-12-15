@@ -1,87 +1,5 @@
 [
   {
-    "name": "Finals Survival Kit Raffle",
-    "type": "Academic Events and Reservations (Undergraduate)",
-    "public": true,
-    "description": "Make finals week a bit more bearable with a goodie bag from the Library filled with yummy treats, school supplies, stickers, and a fidget toy (from the Counseling Department)",
-    "extendedDescription": "",
-    "facility": false,
-    "date": "2026-12-13",
-    "startTime": null,
-    "endTime": null,
-    "startMin": null,
-    "endMin": null,
-    "allDay": true,
-    "room": "Ikeda Library Main Floor",
-    "building": "Ikeda Library",
-    "imageURL": "",
-    "contact": {
-      "name": "Jennifer  Tirrell",
-      "email": "jtirrell@soka.edu"
-    },
-    "org": "Library",
-    "occurrenceCount": 2,
-    "occurrenceDates": [
-      "2026-12-13",
-      "2026-12-14"
-    ],
-    "lastDate": "2026-12-14"
-  },
-  {
-    "name": "Boba Write-In",
-    "type": "Academic Events and Reservations (Undergraduate)",
-    "public": true,
-    "description": "Annual end-of-semester boba write-in event.",
-    "extendedDescription": "",
-    "facility": false,
-    "date": "2026-12-13",
-    "startTime": "1:00 PM",
-    "endTime": "5:00 PM",
-    "startMin": 780,
-    "endMin": 1020,
-    "allDay": false,
-    "room": "Writing Center",
-    "building": "Ikeda Library",
-    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/Boba%20Write-In.png",
-    "contact": {
-      "name": "Cheryl Meyer",
-      "email": "cmeyer@soka.edu"
-    },
-    "org": "Writing Center",
-    "occurrenceCount": 1,
-    "occurrenceDates": [
-      "2026-12-13"
-    ],
-    "lastDate": "2026-12-13"
-  },
-  {
-    "name": "Celtic Christmas",
-    "type": "Campus Events",
-    "public": true,
-    "description": "Returning by popular demand, Titanic piper Eric Rigler and Dirk Freymuth bring their beloved Celtic holiday sounds back for an unforgettable festive celebration.\n\nMore info: https://www.performingarts.soka.edu/calendar-events/celtic-christmas\n\nPresented in partnership with KCRW",
-    "extendedDescription": "<a href=\"https://www.performingarts.soka.edu/calendar-events/celtic-christmas\">More info and tickets</a>",
-    "facility": false,
-    "date": "2026-12-13",
-    "startTime": "3:00 PM",
-    "endTime": "5:00 PM",
-    "startMin": 900,
-    "endMin": 1020,
-    "allDay": false,
-    "room": "Performing Arts Center Concert Hall",
-    "building": "Performing Arts Center",
-    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/Soka-Performing-Arts-Center-20251207-EricRigler-PabloCabrera-Concert-Photo-21%20%281%29%20%281%29.jpg",
-    "contact": {
-      "name": "Renee Bodie",
-      "email": "rbodie@soka.edu"
-    },
-    "org": "Soka Performing Arts Center",
-    "occurrenceCount": 1,
-    "occurrenceDates": [
-      "2026-12-13"
-    ],
-    "lastDate": "2026-12-13"
-  },
-  {
     "name": "Last day of instruction",
     "type": "Academic Calendar",
     "public": true,
@@ -99,6 +17,33 @@
     "imageURL": "",
     "contact": null,
     "org": null,
+    "occurrenceCount": 1,
+    "occurrenceDates": [
+      "2026-12-14"
+    ],
+    "lastDate": "2026-12-14"
+  },
+  {
+    "name": "Finals Survival Kit Raffle",
+    "type": "Academic Events and Reservations (Undergraduate)",
+    "public": true,
+    "description": "Make finals week a bit more bearable with a goodie bag from the Library filled with yummy treats, school supplies, stickers, and a fidget toy (from the Counseling Department)",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2026-12-14",
+    "startTime": null,
+    "endTime": null,
+    "startMin": null,
+    "endMin": null,
+    "allDay": true,
+    "room": "Ikeda Library Main Floor",
+    "building": "Ikeda Library",
+    "imageURL": "",
+    "contact": {
+      "name": "Jennifer  Tirrell",
+      "email": "jtirrell@soka.edu"
+    },
+    "org": "Library",
     "occurrenceCount": 1,
     "occurrenceDates": [
       "2026-12-14"
@@ -1131,6 +1076,33 @@
     "lastDate": "2027-02-03"
   },
   {
+    "name": "Admission High School Group Tour",
+    "type": "Campus Events",
+    "public": true,
+    "description": "The Office of Admission will host Fontana High School for a presentation and group tour.",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2027-02-03",
+    "startTime": "3:00 PM",
+    "endTime": "4:30 PM",
+    "startMin": 900,
+    "endMin": 990,
+    "allDay": false,
+    "room": "Founders Hall Founder's Meeting Room",
+    "building": "Founders Hall",
+    "imageURL": "",
+    "contact": {
+      "name": "Sarah  Spornick",
+      "email": "sspornick@soka.edu"
+    },
+    "org": "Admissions",
+    "occurrenceCount": 1,
+    "occurrenceDates": [
+      "2027-02-03"
+    ],
+    "lastDate": "2027-02-03"
+  },
+  {
     "name": "Spring 2027 Writing Center All-Staff Meeting",
     "type": "Campus Events",
     "public": true,
@@ -1335,6 +1307,33 @@
     "lastDate": "2027-02-10"
   },
   {
+    "name": "RA Selection Group Process",
+    "type": "Campus Events",
+    "public": false,
+    "description": "2027-2028 RA applicants for the 2nd application process will participate in several activities in an evening session.",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2027-02-10",
+    "startTime": "6:30 PM",
+    "endTime": "9:00 PM",
+    "startMin": 1110,
+    "endMin": 1260,
+    "allDay": false,
+    "room": "Affinity Hub (Ikeda 301)",
+    "building": "Ikeda Library",
+    "imageURL": "",
+    "contact": {
+      "name": "Jaime Dance",
+      "email": "jdance@soka.edu"
+    },
+    "org": "Residential Life",
+    "occurrenceCount": 1,
+    "occurrenceDates": [
+      "2027-02-10"
+    ],
+    "lastDate": "2027-02-10"
+  },
+  {
     "name": "Last day to Add; Last day to Drop without record enrollment \u201cW\u201d",
     "type": "Academic Calendar",
     "public": true,
@@ -1491,6 +1490,33 @@
       "2027-04-30"
     ],
     "lastDate": "2027-04-30"
+  },
+  {
+    "name": "ELP : Putting Value-Creating Leadership into Action",
+    "type": "Campus Events",
+    "public": false,
+    "description": "Collaboration with The Writings of Daisaku Ikeda Club",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2027-02-19",
+    "startTime": "5:00 PM",
+    "endTime": "6:30 PM",
+    "startMin": 1020,
+    "endMin": 1110,
+    "allDay": false,
+    "room": "Student Affairs Lobby",
+    "building": "Ikeda Library",
+    "imageURL": "",
+    "contact": {
+      "name": "Sia Tholath",
+      "email": "s.tholath@soka.edu"
+    },
+    "org": "Student Affairs",
+    "occurrenceCount": 1,
+    "occurrenceDates": [
+      "2027-02-19"
+    ],
+    "lastDate": "2027-02-19"
   },
   {
     "name": "Orange County Youth Symphony &amp; String Ensemble Winter Concert",
@@ -3007,6 +3033,33 @@
     "lastDate": "2027-07-27"
   },
   {
+    "name": "Summer at Soka | Shakespeare by the Sea",
+    "type": "Campus Events",
+    "public": false,
+    "description": "Summer at Soka presents Shakespeare by the Sea. \nProduction to be announced soon.",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2027-07-29",
+    "startTime": "7:00 PM",
+    "endTime": "9:30 PM",
+    "startMin": 1140,
+    "endMin": 1290,
+    "allDay": false,
+    "room": "Dining Hall Patio (Full Space)",
+    "building": "Student Center",
+    "imageURL": "",
+    "contact": {
+      "name": "Carin Rodgers-Bronstein",
+      "email": "crodgersbronstein@soka.edu"
+    },
+    "org": "Marketing / Community Relations",
+    "occurrenceCount": 3,
+    "occurrenceDates": [
+      "2027-07-29"
+    ],
+    "lastDate": "2027-07-29"
+  },
+  {
     "name": "Fall block begins",
     "type": "Academic Calendar",
     "public": true,
@@ -3395,5 +3448,29 @@
       "2027-12-13"
     ],
     "lastDate": "2027-12-13"
+  },
+  {
+    "name": "Study day",
+    "type": "Academic Calendar",
+    "public": true,
+    "description": "",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2027-12-14",
+    "startTime": null,
+    "endTime": null,
+    "startMin": null,
+    "endMin": null,
+    "allDay": true,
+    "room": null,
+    "building": null,
+    "imageURL": "",
+    "contact": null,
+    "org": null,
+    "occurrenceCount": 1,
+    "occurrenceDates": [
+      "2027-12-14"
+    ],
+    "lastDate": "2027-12-14"
   }
 ]
