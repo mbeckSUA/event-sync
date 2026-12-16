@@ -1176,6 +1176,35 @@
     "lastDate": "2027-02-08"
   },
   {
+    "name": "Dialogue (For Real)",
+    "type": "Campus Events",
+    "public": true,
+    "description": "DEI-led three-part workshop. This series is an interactive and practice-based workshop designed to deepen ou understanding of dialogue and equip the community with practical skills to navigate conflicts and divisions constructively. This workshop series is open to all SUA students, staff, and faculty.\nGiven the goals and structure of the workshop, participants are required to attend all three\nsessions.",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2027-02-09",
+    "startTime": "5:00 PM",
+    "endTime": "6:30 PM",
+    "startMin": 1020,
+    "endMin": 1110,
+    "allDay": false,
+    "room": "Grand Reading Room (Ikeda 400)",
+    "building": "Ikeda Library",
+    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/Tue.png",
+    "contact": {
+      "name": "Marcos Reginaldo De Souza",
+      "email": "m.reginaldodesouza@soka.edu"
+    },
+    "org": "Diversity, Equity, and Inclusion",
+    "occurrenceCount": 3,
+    "occurrenceDates": [
+      "2027-02-09",
+      "2027-02-16",
+      "2027-02-23"
+    ],
+    "lastDate": "2027-02-23"
+  },
+  {
     "name": "CDO Info Session for SUA Athletics",
     "type": "Campus Events",
     "public": false,
