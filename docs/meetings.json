@@ -1,32 +1,5 @@
 [
   {
-    "name": "Directors Meeting",
-    "type": "Internal Meeting",
-    "public": false,
-    "description": "",
-    "extendedDescription": "",
-    "facility": false,
-    "date": "2026-12-17",
-    "startTime": "2:00 PM",
-    "endTime": "3:30 PM",
-    "startMin": 840,
-    "endMin": 930,
-    "allDay": false,
-    "room": "Affinity Hub (Ikeda 301)",
-    "building": "Ikeda Library",
-    "imageURL": "",
-    "contact": {
-      "name": "Melody  Murakami",
-      "email": "mmurakami@soka.edu"
-    },
-    "org": null,
-    "occurrenceCount": 1,
-    "occurrenceDates": [
-      "2026-12-17"
-    ],
-    "lastDate": "2026-12-17"
-  },
-  {
     "name": "Susan Walsh Lab Meetings",
     "type": "Internal Meeting",
     "public": false,
