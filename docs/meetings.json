@@ -1,59 +1,5 @@
 [
   {
-    "name": "Susan Walsh Lab Meetings",
-    "type": "Internal Meeting",
-    "public": false,
-    "description": "Meetings with lab student workers.",
-    "extendedDescription": "",
-    "facility": false,
-    "date": "2026-12-18",
-    "startTime": "9:00 AM",
-    "endTime": "10:30 AM",
-    "startMin": 540,
-    "endMin": 630,
-    "allDay": false,
-    "room": "CUR 111",
-    "building": "Curie Hall",
-    "imageURL": "",
-    "contact": {
-      "name": "Kelsey Merritt",
-      "email": "kmerritt@soka.edu"
-    },
-    "org": null,
-    "occurrenceCount": 1,
-    "occurrenceDates": [
-      "2026-12-18"
-    ],
-    "lastDate": "2026-12-18"
-  },
-  {
-    "name": "Alumni Board & OAR Meeting",
-    "type": "Internal Meeting",
-    "public": false,
-    "description": "",
-    "extendedDescription": "",
-    "facility": false,
-    "date": "2026-12-18",
-    "startTime": "4:00 PM",
-    "endTime": "5:00 PM",
-    "startMin": 960,
-    "endMin": 1020,
-    "allDay": false,
-    "room": "Founders 114",
-    "building": "",
-    "imageURL": "",
-    "contact": {
-      "name": "Mitsuko  Terui",
-      "email": "mterui@soka.edu"
-    },
-    "org": null,
-    "occurrenceCount": 1,
-    "occurrenceDates": [
-      "2026-12-18"
-    ],
-    "lastDate": "2026-12-18"
-  },
-  {
     "name": "SMC Weekly Check-in",
     "type": "Internal Meeting",
     "public": false,
