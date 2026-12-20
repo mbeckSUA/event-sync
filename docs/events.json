@@ -1,29 +1,5 @@
 [
   {
-    "name": "Fall Semester Grades to the Registrar by 12 Noon",
-    "type": "Academic Calendar",
-    "public": true,
-    "description": "72 hours after final exam scheduled; however, Tuesday 12/22 exams must have grades submitted by Thursday 12/24.",
-    "extendedDescription": "",
-    "facility": false,
-    "date": "2026-12-19",
-    "startTime": null,
-    "endTime": null,
-    "startMin": null,
-    "endMin": null,
-    "allDay": true,
-    "room": null,
-    "building": null,
-    "imageURL": "",
-    "contact": null,
-    "org": null,
-    "occurrenceCount": 1,
-    "occurrenceDates": [
-      "2026-12-19"
-    ],
-    "lastDate": "2026-12-19"
-  },
-  {
     "name": "Final Examinations",
     "type": "Academic Calendar",
     "public": true,
@@ -3147,13 +3123,14 @@
     "imageURL": "",
     "contact": null,
     "org": null,
-    "occurrenceCount": 3,
+    "occurrenceCount": 4,
     "occurrenceDates": [
       "2027-12-15",
       "2027-12-16",
-      "2027-12-17"
+      "2027-12-17",
+      "2027-12-20"
     ],
-    "lastDate": "2027-12-17"
+    "lastDate": "2027-12-20"
   },
   {
     "name": "Fall Semester Grades to the Registrar by 12 Noon",
