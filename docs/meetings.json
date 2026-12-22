@@ -221,6 +221,33 @@
     "lastDate": "2027-04-01"
   },
   {
+    "name": "First Aid and CPR Training",
+    "type": "Internal Meeting",
+    "public": false,
+    "description": "",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2027-02-12",
+    "startTime": "9:00 AM",
+    "endTime": "2:00 PM",
+    "startMin": 540,
+    "endMin": 840,
+    "allDay": false,
+    "room": "CUR 200",
+    "building": "",
+    "imageURL": "",
+    "contact": {
+      "name": "Chintan Amin",
+      "email": "camin@soka.edu"
+    },
+    "org": "Other",
+    "occurrenceCount": 1,
+    "occurrenceDates": [
+      "2027-02-12"
+    ],
+    "lastDate": "2027-02-12"
+  },
+  {
     "name": "Student Orientation Leader Group Interview",
     "type": "Internal Meeting",
     "public": false,
