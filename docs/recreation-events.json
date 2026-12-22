@@ -5,7 +5,7 @@
     "public": false,
     "description": "12/14-12/18: 10am-8pm\n12/19-12/20: Closed\n12/21-12/23: 11am-5pm\n12/24-12/27: Closed\n12/28-12/31: 11am-5pm\n1/1: Closed\n1/2-1/3: 11am-5pm\n1/4-1/5: 8am-8pm",
     "extendedDescription": "",
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "startTime": "11:00 AM",
     "endTime": "5:00 PM",
     "startMin": 660,
@@ -19,16 +19,8 @@
       "email": "emlee@soka.edu"
     },
     "org": "Recreation",
-    "occurrenceCount": 13,
+    "occurrenceCount": 12,
     "occurrences": [
-      {
-        "date": "2026-12-21",
-        "startTime": "11:00 AM",
-        "endTime": "5:00 PM",
-        "startMin": 660,
-        "endMin": 1020,
-        "allDay": false
-      },
       {
         "date": "2026-12-22",
         "startTime": "11:00 AM",
@@ -127,7 +119,6 @@
       }
     ],
     "occurrenceDates": [
-      "2026-12-21",
       "2026-12-22",
       "2026-12-23",
       "2026-12-24",
