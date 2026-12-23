@@ -27,6 +27,33 @@
     "lastDate": "2026-12-22"
   },
   {
+    "name": "ASB Seminar #5",
+    "type": "Internal Meeting",
+    "public": false,
+    "description": "",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2027-01-13",
+    "startTime": "5:00 PM",
+    "endTime": "6:30 PM",
+    "startMin": 1020,
+    "endMin": 1110,
+    "allDay": false,
+    "room": "Affinity Hub (Ikeda 301)",
+    "building": "Ikeda Library",
+    "imageURL": "",
+    "contact": {
+      "name": "Sia Tholath",
+      "email": "s.tholath@soka.edu"
+    },
+    "org": "Student Affairs",
+    "occurrenceCount": 1,
+    "occurrenceDates": [
+      "2027-01-13"
+    ],
+    "lastDate": "2027-01-13"
+  },
+  {
     "name": "Founders Gallery Closed",
     "type": "Internal Meeting",
     "public": true,

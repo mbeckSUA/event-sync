@@ -167,6 +167,33 @@
     "lastDate": "2027-01-12"
   },
   {
+    "name": "How to AI Part 2",
+    "type": "Campus Events",
+    "public": false,
+    "description": "",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2027-01-12",
+    "startTime": "5:00 PM",
+    "endTime": "6:30 PM",
+    "startMin": 1020,
+    "endMin": 1110,
+    "allDay": false,
+    "room": "CUR 200",
+    "building": "",
+    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/Your%20paragraph%20text.png",
+    "contact": {
+      "name": "Sia Tholath",
+      "email": "s.tholath@soka.edu"
+    },
+    "org": "Student Affairs",
+    "occurrenceCount": 1,
+    "occurrenceDates": [
+      "2027-01-12"
+    ],
+    "lastDate": "2027-01-12"
+  },
+  {
     "name": "Seong-Jin Cho, piano",
     "type": "Performing Arts Center",
     "public": true,
@@ -238,7 +265,7 @@
     "allDay": false,
     "room": "CUR 218",
     "building": "Curie Hall",
-    "imageURL": "",
+    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/University%20of%20Pacific%20Masters%20Recruitment.png",
     "contact": null,
     "org": "Academic Affairs",
     "occurrenceCount": 1,
@@ -347,6 +374,33 @@
     "lastDate": "2027-01-21"
   },
   {
+    "name": "Getting to Know the Speech: A Lunch Review",
+    "type": "Campus Events",
+    "public": false,
+    "description": "Collaboration with DEI and Office of Student Leadership and Service Engagement for MLK Week",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2027-01-21",
+    "startTime": "11:30 AM",
+    "endTime": "1:30 PM",
+    "startMin": 690,
+    "endMin": 810,
+    "allDay": false,
+    "room": "SC 401",
+    "building": "Student Center",
+    "imageURL": "",
+    "contact": {
+      "name": "Sia Tholath",
+      "email": "s.tholath@soka.edu"
+    },
+    "org": "Student Affairs",
+    "occurrenceCount": 1,
+    "occurrenceDates": [
+      "2027-01-21"
+    ],
+    "lastDate": "2027-01-21"
+  },
+  {
     "name": "Last day to drop with record enrollment \u201cW\u201d",
     "type": "Academic Calendar",
     "public": true,
@@ -369,33 +423,6 @@
       "2027-01-22"
     ],
     "lastDate": "2027-01-22"
-  },
-  {
-    "name": "Pacific Classic Gymnastics Meet (Items stored overnight)",
-    "type": "External Rental",
-    "public": true,
-    "description": "",
-    "extendedDescription": "",
-    "facility": false,
-    "date": "2027-01-23",
-    "startTime": "7:00 AM",
-    "endTime": "10:00 PM",
-    "startMin": 420,
-    "endMin": 1320,
-    "allDay": false,
-    "room": "Gymnasium",
-    "building": "Recreation Center",
-    "imageURL": "",
-    "contact": {
-      "name": "Fae  Monroe",
-      "email": "fmonroe@soka.edu"
-    },
-    "org": "Events & Conferences",
-    "occurrenceCount": 1,
-    "occurrenceDates": [
-      "2027-01-23"
-    ],
-    "lastDate": "2027-01-23"
   },
   {
     "name": "Founders Gallery Closed",
