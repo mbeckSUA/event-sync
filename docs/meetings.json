@@ -192,6 +192,33 @@
     "lastDate": "2027-02-03"
   },
   {
+    "name": "SLA Spring Retreat",
+    "type": "Internal Meeting",
+    "public": false,
+    "description": "",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2027-02-06",
+    "startTime": "9:00 AM",
+    "endTime": "3:00 PM",
+    "startMin": 540,
+    "endMin": 900,
+    "allDay": false,
+    "room": "Athenaeum Indoor Main Room",
+    "building": "Athenaeum",
+    "imageURL": "",
+    "contact": {
+      "name": "Melody  Murakami",
+      "email": "mmurakami@soka.edu"
+    },
+    "org": null,
+    "occurrenceCount": 3,
+    "occurrenceDates": [
+      "2027-02-06"
+    ],
+    "lastDate": "2027-02-06"
+  },
+  {
     "name": "EDU 520 Seminars",
     "type": "Internal Meeting",
     "public": false,
