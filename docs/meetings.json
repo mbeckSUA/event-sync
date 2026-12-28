@@ -1,5 +1,32 @@
 [
   {
+    "name": "Capstone Writing Group",
+    "type": "Internal Meeting",
+    "public": false,
+    "description": "The Capstone Writing Group provides a space for senior students to make progress on their capstones, no matter their concentratin or where they are at in the process. Sessions are designed to inspire productivity, motivate group members, and provide support on all aspects of the capstone project. Drop in participation is welcome, but full committment produces maximum benefit.",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2027-01-11",
+    "startTime": "10:00 AM",
+    "endTime": "12:00 PM",
+    "startMin": 600,
+    "endMin": 720,
+    "allDay": false,
+    "room": "Writing Center",
+    "building": "Ikeda Library",
+    "imageURL": "",
+    "contact": {
+      "name": "Debbie Goss",
+      "email": "dgoss@soka.edu"
+    },
+    "org": "Writing Center",
+    "occurrenceCount": 1,
+    "occurrenceDates": [
+      "2027-01-11"
+    ],
+    "lastDate": "2027-01-11"
+  },
+  {
     "name": "ASB Seminar #5",
     "type": "Internal Meeting",
     "public": false,
@@ -25,6 +52,33 @@
       "2027-01-13"
     ],
     "lastDate": "2027-01-13"
+  },
+  {
+    "name": "Capstone Writing Group",
+    "type": "Internal Meeting",
+    "public": false,
+    "description": "The Capstone Writing Group provides a space for senior students to make progress on their capstones, no matter their concentratin or where they are at in the process. Sessions are designed to inspire productivity, motivate group members, and provide support on all aspects of the capstone project. Drop in participation is welcome, but full committment produces maximum benefit.",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2027-01-20",
+    "startTime": "10:00 AM",
+    "endTime": "12:00 PM",
+    "startMin": 600,
+    "endMin": 720,
+    "allDay": false,
+    "room": "Writing Center",
+    "building": "Ikeda Library",
+    "imageURL": "",
+    "contact": {
+      "name": "Debbie Goss",
+      "email": "dgoss@soka.edu"
+    },
+    "org": "Writing Center",
+    "occurrenceCount": 1,
+    "occurrenceDates": [
+      "2027-01-20"
+    ],
+    "lastDate": "2027-01-20"
   },
   {
     "name": "Founders Gallery Closed",
@@ -109,6 +163,60 @@
       "2027-01-21"
     ],
     "lastDate": "2027-01-21"
+  },
+  {
+    "name": "Capstone Writing Group",
+    "type": "Internal Meeting",
+    "public": false,
+    "description": "The Capstone Writing Group provides a space for senior students to make progress on their capstones, no matter their concentratin or where they are at in the process. Sessions are designed to inspire productivity, motivate group members, and provide support on all aspects of the capstone project. Drop in participation is welcome, but full committment produces maximum benefit.",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2027-01-25",
+    "startTime": "10:00 AM",
+    "endTime": "12:00 PM",
+    "startMin": 600,
+    "endMin": 720,
+    "allDay": false,
+    "room": "Writing Center",
+    "building": "Ikeda Library",
+    "imageURL": "",
+    "contact": {
+      "name": "Debbie Goss",
+      "email": "dgoss@soka.edu"
+    },
+    "org": null,
+    "occurrenceCount": 1,
+    "occurrenceDates": [
+      "2027-01-25"
+    ],
+    "lastDate": "2027-01-25"
+  },
+  {
+    "name": "Capstone Writing Group",
+    "type": "Internal Meeting",
+    "public": false,
+    "description": "The Capstone Writing Group provides a space for senior students to make progress on their capstones, no matter their concentratin or where they are at in the process. Sessions are designed to inspire productivity, motivate group members, and provide support on all aspects of the capstone project. Drop in participation is welcome, but full committment produces maximum benefit.",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2027-01-29",
+    "startTime": "10:00 AM",
+    "endTime": "12:00 PM",
+    "startMin": 600,
+    "endMin": 720,
+    "allDay": false,
+    "room": "Writing Center",
+    "building": "Ikeda Library",
+    "imageURL": "",
+    "contact": {
+      "name": "Debbie Goss",
+      "email": "dgoss@soka.edu"
+    },
+    "org": null,
+    "occurrenceCount": 1,
+    "occurrenceDates": [
+      "2027-01-29"
+    ],
+    "lastDate": "2027-01-29"
   },
   {
     "name": "Kansai High School Group Presentation & Campus Tour",
