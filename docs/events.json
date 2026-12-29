@@ -2697,6 +2697,33 @@
     "lastDate": "2027-05-31"
   },
   {
+    "name": "Gospel Voices of Orange County",
+    "type": "Performing Arts Center",
+    "public": false,
+    "description": "",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2027-06-13",
+    "startTime": "10:00 AM",
+    "endTime": "10:00 PM",
+    "startMin": 600,
+    "endMin": 1320,
+    "allDay": false,
+    "room": null,
+    "building": null,
+    "imageURL": "",
+    "contact": {
+      "name": "Antoinette  Rossman",
+      "email": "arossman@soka.edu"
+    },
+    "org": "Soka Performing Arts Center",
+    "occurrenceCount": 1,
+    "occurrenceDates": [
+      "2027-06-13"
+    ],
+    "lastDate": "2027-06-13"
+  },
+  {
     "name": "SBP/SWC Completion Ceremony Rehearsal & Set-up",
     "type": "Campus Events",
     "public": false,
@@ -3146,6 +3173,33 @@
       "email": "sspornick@soka.edu"
     },
     "org": "Admissions",
+    "occurrenceCount": 1,
+    "occurrenceDates": [
+      "2027-10-23"
+    ],
+    "lastDate": "2027-10-23"
+  },
+  {
+    "name": "Angela Hewitt",
+    "type": "Performing Arts Center",
+    "public": false,
+    "description": "Back by popular demand, we\u2019re excited to welcome the incomparable pianist Angela Hewitt in recital for her much-anticipated return, following last season\u2019s unforgettable performance.\nhttps://www.performingarts.soka.edu/calendar-events/angela-hewitt-0",
+    "extendedDescription": "",
+    "facility": false,
+    "date": "2027-10-23",
+    "startTime": "3:00 PM",
+    "endTime": "5:00 PM",
+    "startMin": 900,
+    "endMin": 1020,
+    "allDay": false,
+    "room": "Performing Arts Center Concert Hall",
+    "building": "Performing Arts Center",
+    "imageURL": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/soka_peoplesoft_direct/Angela%20Hewitt.jpg",
+    "contact": {
+      "name": "Renee Bodie",
+      "email": "rbodie@soka.edu"
+    },
+    "org": "Soka Performing Arts Center",
     "occurrenceCount": 1,
     "occurrenceDates": [
       "2027-10-23"
