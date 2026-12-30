@@ -1657,30 +1657,6 @@
     "lastDate": "2027-03-11"
   },
   {
-    "name": "Men's Volleyball vs Olivet Nazarene University (Ill.)",
-    "type": "Athletics",
-    "public": true,
-    "description": "Soka University Men's Volleyball vs Olivet Nazarene University (Ill.) | Location: Aliso Viejo, Calif.",
-    "extendedDescription": "",
-    "facility": false,
-    "date": "2027-03-12",
-    "startTime": "6:00 PM",
-    "endTime": "8:00 PM",
-    "startMin": 1080,
-    "endMin": 1200,
-    "allDay": false,
-    "room": "Gymnasium",
-    "building": "Recreation Center",
-    "imageURL": "",
-    "contact": null,
-    "org": null,
-    "occurrenceCount": 1,
-    "occurrenceDates": [
-      "2027-03-12"
-    ],
-    "lastDate": "2027-03-12"
-  },
-  {
     "name": "Conrad Tao and Academy of St Martin in the Fields",
     "type": "Campus Events",
     "public": true,
