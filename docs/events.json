@@ -6,7 +6,7 @@
     "description": "Founders Gallery and Soka University will be closed for the holiday break from December 24, 2026 - January 1, 2027.",
     "extendedDescription": "",
     "facility": false,
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "startTime": null,
     "endTime": null,
     "startMin": null,
@@ -20,9 +20,8 @@
       "email": "crodgersbronstein@soka.edu"
     },
     "org": "Marketing / Community Relations",
-    "occurrenceCount": 3,
+    "occurrenceCount": 2,
     "occurrenceDates": [
-      "2026-12-30",
       "2026-12-31",
       "2027-01-01"
     ],
